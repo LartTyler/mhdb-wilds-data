@@ -35,11 +35,10 @@ pub fn process(config: &Config, filters: &[Processor], context: &Context) -> any
     let reward_tables = rewards::load_reward_tables(config)?;
 
     let mut missions: Vec<Mission> = Vec::new();
-    let mut assignment_queue: Vec<SortData> = Vec::new();
 
     // Initial pass handles main, side, and extra missions. Any QuestData files belonging to one of
     // these missions needs to be created as a standalone assignment (in addition to defining
-    // relevant quest info for the mission itself).
+    // relevant quest info for the mission itself). This will be handled in the second loop below.
     for (index, data) in data.into_iter().enumerate() {
         if data.is_ignored() {
             log::trace!(
@@ -94,7 +93,7 @@ pub fn process(config: &Config, filters: &[Processor], context: &Context) -> any
         placeholders.find_and_apply(&data.description_guid, &mut mission.descriptions)?;
 
         let quest = if let Some(quest) = files.quest.as_ref() {
-            Some((quest, mission_id))
+            Some(quest)
         } else {
             log::trace!("Searching referenced IDs in mission files for {mission_id}'s quest file.");
 
@@ -105,14 +104,14 @@ pub fn process(config: &Config, filters: &[Processor], context: &Context) -> any
                     let other_mission_id = other_files.mission.id;
                     log::trace!("Found! {mission_id} is referenced by {}", other_mission_id);
 
-                    other_files.quest.as_ref().map(|quest| (quest, other_mission_id))
+                    other_files.quest.as_ref()
                 } else {
                     None
                 }
             })
         };
 
-        if let Some((quest, quest_mission_id)) = quest {
+        if let Some(quest) = quest {
             let objective = Objective {
                 kind: quest.kind,
                 requirements: quest.requirements.clone(),
@@ -121,18 +120,12 @@ pub fn process(config: &Config, filters: &[Processor], context: &Context) -> any
             };
 
             mission.objective = Some(objective);
-
-            assignment_queue.push(SortData {
-                mission_id: quest_mission_id,
-                order: index,
-            });
         }
 
         missions.push(mission);
     }
 
-    let mut other_missions = sort_data::load(config)?;
-    other_missions.append(&mut assignment_queue);
+    let other_missions = sort_data::load(config)?;
 
     for SortData { mission_id, order } in other_missions {
         let Some(files) = mission_files.get(&mission_id) else {
