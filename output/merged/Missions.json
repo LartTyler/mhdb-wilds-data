@@ -115,6 +115,121 @@
     }
   },
   {
+    "game_id": -2085359872,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "星の隊　エリック",
+      "en": "Erik (Astrum Unit)",
+      "fr": "Erik (unité Astrum)",
+      "it": "Erik (unità Astrum)",
+      "de": "Erik (Astrum-Einheit)",
+      "es": "Erik (unidad Astrum)",
+      "ru": "Эрик (отряд «Аструм»)",
+      "pl": "Erik (Jednostka Astrum)",
+      "pt-BR": "Erik (Unidade Astrum)",
+      "ko": "별 부대 에릭",
+      "zh-Hant": "星辰隊　艾力克",
+      "zh-Hans": "星之队　艾瑞克",
+      "ar": "إريك (وحدة أستروم)",
+      "th": "เอริค (หน่วยแอสตรัม)",
+      "es-419": "Erik (unidad Astrum)"
+    },
+    "level": 2,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "慈悲無き閃光",
+      "en": "A Merciless Glare",
+      "fr": "Les éclairs de la colère",
+      "it": "Un bagliore impietoso",
+      "de": "Ein erbarmungsloser Blick",
+      "es": "Mirada implacable",
+      "ru": "Безжалостный взгляд",
+      "pl": "Bezlitosne spojrzenie",
+      "pt-BR": "Um Olhar Impiedoso",
+      "ko": "무자비한 섬광",
+      "zh-Hant": "殘酷的閃光",
+      "zh-Hans": "残酷的闪光",
+      "ar": "وهج لا يرحم",
+      "th": "แววตาไร้ปรานี",
+      "es-419": "Una mirada implacable"
+    },
+    "descriptions": {
+      "ja": "風吹き山にて砂地の頂点と思われるモンスターと白の孤影を発見。\r\n白の孤影は逃走、残された頂点の存在は気が立っている模様。村の\r\n安全確保のため該当モンスターの討伐を要請。",
+      "en": "A monster—suspected to be the desert's apex predator—\r\nand the White Wraith have been spotted atop Wind's Gasp.\r\nThe apex predator began to rampage in the wake of the\r\nWhite Wraith's absence. The monster must be slain for the\r\nsafety of the village.",
+      "fr": "Un monstre qui semble être le prédateur ultime du désert\r\na été découvert au Souffle du vent avec le Spectre blanc.\r\nCe dernier a quitté les lieux, laissant le prédateur ultime\r\nde la zone dans une rage folle. Il faut absolument l'éliminer\r\npour protéger le village.",
+      "it": "Un mostro, che si sospetta essere il predatore alfa del\r\ndeserto, e lo Spettro bianco sono stati avvistati sulla cima\r\ndel Respiro del vento. Il predatore alfa ha iniziato a\r\nscatenarsi in seguito all'assenza dello Spettro bianco.\r\nBisogna ucciderlo per mantenere sicuro il villaggio.",
+      "de": "Ein Monster, vermutlich der Apex-Räuber der Wüste, wurde\r\nzusammen mit dem Weißen Geist am Gipfel der Röchelzinne\r\ngesichtet. Nachdem sich der Weiße Geist davongemacht hat,\r\nist das Monster durchgedreht. Für die Sicherheit des Dorfes\r\nmuss es erlegt werden!",
+      "es": "Se ha avistado a un monstruo (quizá el superdepredador\r\ndel desierto) y al Espectro blanco en la cima del Suspiro\r\ndel Viento. Ante la ausencia del Espectro blanco, se ha\r\ndesbocado el superdepredador.\r\nHay que abatir al monstruo por el bien de la aldea.",
+      "ru": "На вершине горы Дух Ветра замечено существо —\r\nвероятно, высший хищник пустынного региона.\r\nТам же появился и Белый призрак. А когда Призрак\r\nскрылся, высший монстр впал в ярость. Теперь\r\nего придётся уничтожить, чтобы спасти деревню.",
+      "pl": "Na szczycie Tchnienia Wiatru spostrzeżono potwora –\r\nprawdopodobnie alfę pustyni – i Białe Widmo. Po zniknięciu\r\nBiałego Widma alfa wpadł w szał. Dla bezpieczeństwa wioski\r\nnależy zgładzić potwora.",
+      "pt-BR": "Um monstro, que deve ser o predador máximo do deserto, e\r\no Espectro Branco, foram vistos no topo do Suspiro do Vento.\r\nO predador máximo entrou em frenesi na ausência do Espectro\r\nBranco. O monstro deve ser abatido, pela segurança da aldeia.",
+      "ko": "바람 부는 산에서 사막의 정점으로 보이는\r\n몬스터와 하얀 그림자를 발견.\r\n하얀 그림자는 도주, 남겨진 정점의 존재는\r\n흥분한 상태. 마을의 안전 확보를 위해 토벌을 요청.",
+      "zh-Hant": "被認為是沙地頂級捕食者的魔物和白之孤影在風拂山出現了。\r\n目前白之孤影已經逃走，留下的頂級捕食者看起來很暴躁。\r\n為了確保村莊的安全，請討伐該魔物。",
+      "zh-Hans": "我们在风来山发现了白色孤影，以及疑似沙地顶级捕食者的怪物。\r\n目前白色孤影已经逃走，留下的顶级捕食者显得十分暴躁。\r\n为确保村庄安全，公会要求你讨伐该怪物。",
+      "ar": "تم رصد كلٍ من الشبح الأبيض ووحش يُشتبه\r\nفي أنه المفترس المهيمن للصحراء، على قمة\r\nشهيق الرياح. بدأ المفترس المهيمن يثور على\r\nإثر غياب الشبح الأبيض. لا بد من ذبح الوحش\r\nمن أجل سلامة القرية.",
+      "th": "พบมอนสเตอร์ซึ่งต้องสงสัยว่าเป็นสุดยอดนักล่าแห่ง\r\nทะเลทราย และเจตภูตขาวอยู่บนภูผาลมสะอื้น หลังจากที่\r\nเจตภูตขาวจากไป สุดยอดนักล่าก็เริ่มอาละวาด เพื่อความ\r\nปลอดภัยของหมู่บ้าน จึงต้องโค่นมอนสเตอร์ตัวนี้ให้ได้",
+      "es-419": "Avistaron a un monstruo (quizá el mayor depredador\r\ndel desierto) y al espectro blanco peleando en la\r\ncima del Suspiro del Viento. El mayor depredador se\r\ndesbocó luego de perder contra el espectro blanco.\r\nHay que abatir al monstruo por el bien de la aldea."
+    },
+    "chapter": null,
+    "sort": 13,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 3
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -1547364608,
+            "count": 1
+          }
+        ]
+      },
+      "location": -1226157568
+    },
+    "rewards": {
+      "zenny": 8280,
+      "hunter_rank_points": 90,
+      "guild_points": 45,
+      "items": [
+        {
+          "item_id": 26,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 28,
+          "amount": 2,
+          "chance": 14
+        },
+        {
+          "item_id": 54,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 59,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 67,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 622,
+          "amount": 1,
+          "chance": 22
+        }
+      ]
+    }
+  },
+  {
     "game_id": -2081832320,
     "kind": "optional",
     "client_names": {
@@ -340,6 +455,130 @@
           "item_id": 624,
           "amount": 1,
           "chance": 20
+        }
+      ]
+    }
+  },
+  {
+    "game_id": -2047311488,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "星の隊　オリヴィア",
+      "en": "Olivia (Astrum Unit)",
+      "fr": "Olivia (unité Astrum)",
+      "it": "Olivia (unità Astrum)",
+      "de": "Olivia (Astrum-Einheit)",
+      "es": "Olivia (unidad Astrum)",
+      "ru": "Оливия (отряд «Аструм»)",
+      "pl": "Olivia (Jednostka Astrum)",
+      "pt-BR": "Olivia (Unidade Astrum)",
+      "ko": "별 부대 올리비아",
+      "zh-Hant": "星辰隊　奧莉維亞",
+      "zh-Hans": "星之队　奥利维娅",
+      "ar": "أوليفيا (وحدة أستروم)",
+      "th": "โอลิเวีย (หน่วยแอสตรัม)",
+      "es-419": "Olivia (unidad Astrum)"
+    },
+    "level": 5,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "美麗に舞う花雷",
+      "en": "Thundering Flowers",
+      "fr": "Fleurs foudroyantes",
+      "it": "Fiori tonanti",
+      "de": "Donnernde Blumen",
+      "es": "Flores atronadoras",
+      "ru": "Грозовые цветы",
+      "pl": "Grzmiące kwiaty",
+      "pt-BR": "Flores Trovejantes",
+      "ko": "벼락 속에서 춤추는 꽃",
+      "zh-Hant": "翩翩起舞的薔薇與雷電",
+      "zh-Hans": "美丽舞动的花与雷",
+      "ar": "أزهار الرعد",
+      "th": "บุปผาสายฟ้าฟาด",
+      "es-419": "Flores atronadoras"
+    },
+    "descriptions": {
+      "ja": "歴戦の個体ラバラ・バリナにより、護竜アンジャナフ亜種が繭から\r\n生まれてしまう。これも竜都の跡形が示す生態系の姿であろうか。\r\nただ、ギルドとしてやることは一つ。両モンスターの狩猟のみ。",
+      "en": "A tempered Lala Barina has caused a Guardian Fulgur\r\nAnjanath to emerge from its cocoon. Is this a natural\r\noccurrence here in Wyveria, I wonder? Whatever the case\r\nmay be, the Guild's mission is clear: hunt both monsters.",
+      "fr": "Une Lala Barina alpha a fait jaillir de son cocon un Anjanath\r\ntonnerre Gardien. Est-ce un phénomène naturel à Wyveria ?\r\nQuoi qu'il en soit, la mission de la Guilde est claire :\r\nces deux monstres doivent être chassés.",
+      "it": "Un Lala Barina temprato ha provocato la schiusa di un\r\nbozzolo di Anjanath tonante guardiano. Chissà se è un evento\r\nnaturale qui a Wyveria. In ogni caso, la missione della\r\nGilda è chiara: dare la caccia ai due mostri.",
+      "de": "Eine Gehärtete Lala Barina hat dafür gesorgt, dass ein\r\nWächter-Fulgur-Anjanath aus seinem Kokon ausgebrochen\r\nist. Ob das ein natürliches Ereignis in Wyveria ist? Die Auf-\r\ngabe der Gilde steht fest: beide Monster erjagen.",
+      "es": "Una Lala Barina curtida ha hecho que un Anjanath\r\nFulgúreo Guardián salga de su crisálida. ¿Es un fenómeno\r\nnatural de Wyveria? Sea cual sea el caso, el deber\r\ndel gremio es claro: hay que cazar a ambos monstruos.",
+      "ru": "Появление закалённой лалы барины привело к пробуждению\r\nгромового аньяната-стража. Неужели это обычное явление\r\nдля экосистемы Виверии? Как бы то ни было, задача Гильдии\r\nясна: необходимо победить обоих монстров.",
+      "pl": "Za sprawą zahartowanego Lala Bariny, Piorunowy Anjanath\r\nStrażnik wyłonił się ze swojego kokonu. Zastanawiam się, czy\r\njest to naturalne zjawisko w Ruinach Wiwerii? Tak czy inaczej,\r\nmisja Gildii jest jasna: trzeba upolować oba potwory.",
+      "pt-BR": "Uma Lala Barina aguerrida fez com que um Anjanath\r\nFulgurante Guardião saísse de seu casulo. Isso é algo\r\nnatural em Serperia? De qualquer forma, o papel da\r\nGuilda está claro: caçar os dois monstros.",
+      "ko": "역전의 개체 라바라 바리나 때문에 수호룡 안쟈나프 아종이 고치에서\r\n태어나려 한다. 이것도 용도의 폐허가 보여 주는 생태계의\r\n모습인가? 길드가 할 일은 하나. 두 몬스터를 사냥한다.",
+      "zh-Hant": "在歷戰刺花蜘蛛的影響下，護雷顎龍從繭中誕生。這也是龍都遺跡\r\n生態系的自然面貌嗎？無論如何，公會的職責始終如一，就是狩獵\r\n那兩頭魔物。",
+      "zh-Hans": "受历战个体刺花蜘蛛影响，护雷颚龙从茧中诞生。\r\n这也是龙都遗迹所要展示的生态系统的面貌吗？\r\n但无论如何，公会唯一需要做的就是——狩猎这两头怪物。",
+      "ar": "تسبب (لالا بارينا) غاضب في خروج (أنجاناث) رعدي حارس\r\nمن شرنقته. هل هذا حدث طبيعي\r\nهنا في وايفيريا؟ أيًا كان الأمر،\r\nفإن مَهمة الرابطة واضحة: اصطياد كلا الوحشين.",
+      "th": "ลาลา บารินาสุดแกร่งทำให้การ์เดียนฟูลเกอร์อันจานาธ\r\nโผล่ออกมาจากรังดักแด้ นี่เป็นเหตุการณ์ธรรมชาติใน\r\nไววีเรียหรือเปล่า ไม่ว่าจะอย่างไร ภารกิจของกิลด์\r\nก็ชัดเจน คือต้องล่ามอนสเตอร์ทั้งสองตัว",
+      "es-419": "Una Lala Barina curtida hizo que un Anjanath Fulgúreo\r\nGuardián salga de su capullo. ¿Es un fenómeno natural\r\nde Wyveria? Sea cual sea el caso, la misión del gremio\r\nes clara: cazar a ambos monstruos."
+    },
+    "chapter": null,
+    "sort": 35,
+    "objective": {
+      "kind": "hunt",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 20
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 107194928,
+            "count": 1
+          },
+          {
+            "monster_id": -1528962176,
+            "count": 1
+          }
+        ]
+      },
+      "location": 327401792
+    },
+    "rewards": {
+      "zenny": 35640,
+      "hunter_rank_points": 1694,
+      "guild_points": 507,
+      "items": [
+        {
+          "item_id": 157,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 598,
+          "amount": 1,
+          "chance": 20
+        },
+        {
+          "item_id": 608,
+          "amount": 1,
+          "chance": 10
+        },
+        {
+          "item_id": 620,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 624,
+          "amount": 2,
+          "chance": 20
+        },
+        {
+          "item_id": 659,
+          "amount": 1,
+          "chance": 10
+        },
+        {
+          "item_id": 665,
+          "amount": 1,
+          "chance": 10
         }
       ]
     }
@@ -810,6 +1049,126 @@
     }
   },
   {
+    "game_id": -1780491904,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 3,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "氷鎖の試練",
+      "en": "The Rimechain Trial",
+      "fr": "L'épreuve des Cimes",
+      "it": "La prova di Brinachiusa",
+      "de": "Die Prüfung an der Frostspitze",
+      "es": "La prueba del pico de Escarcha",
+      "ru": "Испытание Морозной Цепи",
+      "pl": "Droga Szronowych Łańcuchów",
+      "pt-BR": "A Prova Trancagelada",
+      "ko": "빙쇄의 시련",
+      "zh-Hant": "冰鎖的試煉",
+      "zh-Hans": "冰锁试炼",
+      "ar": "اختبار ريميتشين",
+      "th": "บททดสอบน้ำแข็ง ร้อยเรียง",
+      "es-419": "La prueba de Pico Cadena"
+    },
+    "descriptions": {
+      "ja": "耳の方が住まうスージャへと向かうには、足場との接地面を氷結さ\r\nせて凍峰を自在に渡る巨大なモンスターを退けなくはなりません。\r\n安全確保のため、該当モンスターの撃退を要請します。",
+      "en": "We must get to Suja and locate the Allhearken, but a huge\r\nmonster freezing the peaks of the mountain is blocking\r\nthe path. It must be driven off to ensure the safety of all.",
+      "fr": "Nous devons aller à Suja et trouver l'Oreille-de-tous, mais\r\nun énorme monstre qui gèle les cimes de la montagne bloque\r\nle chemin. Il faut le chasser pour assurer la sécurité de tous.",
+      "it": "Dobbiamo raggiungere Suja e trovare Colei che sente tutto,\r\nma un enorme mostro che sta congelando le vette della\r\nmontagna blocca il percorso. Dev'essere scacciato per\r\ngarantire la sicurezza di tutti.",
+      "de": "Wir müssen Suja erreichen und die Allhörende finden, aber\r\nein riesiges Monster, das den Boden gefriert, um sich frei\r\ndurch die Klippen zu bewegen, versperrt den Weg. Es muss\r\nverjagt werden, um die Sicherheit aller zu gewährleisten.",
+      "es": "Debemos llegar hasta Suja y localizar a la Suma Oyente, pero un\r\nenorme monstruo que hiela las montañas bloquea el camino.\r\nHay que ahuyentarlo por la seguridad de todo el mundo.",
+      "ru": "Нужно добраться до Судджи и найти Всеслышащую,\r\nно путь преграждает огромный монстр, сковавший\r\nгорные вершины льдом. Его необходимо прогнать.",
+      "pl": "Musimy dostać się do Sui i zlokalizować Wszechsłuchaczkę,\r\nale ogromny potwór zamrażający szczyty góry blokuje ścieżkę.\r\nDla zapewnienia wszystkim bezpieczeństwa trzeba go przepędzić.",
+      "pt-BR": "Precisamos encontrar a Audiente em Suja, mas um monstro\r\nenorme está congelando o pico da montanha e bloqueando\r\no caminho. Pela segurança de todos, ele deve ser afugentado.",
+      "ko": "긴 귀를 가진 분이 사는 스자에 가려면 발이 닿는 곳을\r\n얼려 봉우리를 자유롭게 넘나드는 거대한 몬스터를 물리쳐야\r\n합니다. 안전 확보를 위해 몬스터 격퇴를 요청합니다.",
+      "zh-Hant": "要前往長耳智者居住的蘇加，我們必須擊退路上的巨大魔物。\r\n牠能凍結立足的地面，使自己能自由穿越凍峰。為了確保安全，\r\n請你擊退牠。",
+      "zh-Hans": "为了前往长耳智者所在的酥加，我们必须驱逐一头巨大的怪物。\r\n它能将落脚之处冻结，借此在冻峰来去自如。\r\n为了保障安全，公会要求你将之击退。",
+      "ar": "علينا أن نبلغ (سوجا) ونعثر على الصاغية،\r\nلكن يعترض الطريق وحش ضخم يجمد قمم الجبل.\r\nلا بد من طرده لضمان سلامة الجميع.",
+      "th": "เราต้องเดินทางไปยังซูจาเพื่อตามหาผู้สดับฟ้าดิน แต่มี\r\nมอนสเตอร์ขนาดใหญ่ที่แช่แข็งทั้งยอดเขาขวางทางเรา\r\nอยู่ ต้องขับไล่มันไปเพื่อให้ทุกคนปลอดภัย",
+      "es-419": "Debemos llegar hasta Suja y localizar a la omnioyente,\r\npero un enorme monstruo que hiela las montañas bloquea\r\nel camino. Hay que ahuyentarlo por la seguridad de todo\r\nel mundo."
+    },
+    "chapter": null,
+    "sort": 21,
+    "objective": {
+      "kind": "repel",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 5
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 1553456768,
+            "count": 2
+          }
+        ]
+      },
+      "location": 544388992
+    },
+    "rewards": {
+      "zenny": 9720,
+      "hunter_rank_points": 150,
+      "guild_points": 50,
+      "items": [
+        {
+          "item_id": 28,
+          "amount": 2,
+          "chance": 13
+        },
+        {
+          "item_id": 54,
+          "amount": 1,
+          "chance": 14
+        },
+        {
+          "item_id": 55,
+          "amount": 1,
+          "chance": 8
+        },
+        {
+          "item_id": 59,
+          "amount": 1,
+          "chance": 13
+        },
+        {
+          "item_id": 156,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 619,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 623,
+          "amount": 1,
+          "chance": 22
+        }
+      ]
+    }
+  },
+  {
     "game_id": -1769025280,
     "kind": "optional",
     "client_names": {
@@ -920,6 +1279,121 @@
           "item_id": 67,
           "amount": 2,
           "chance": 15
+        }
+      ]
+    }
+  },
+  {
+    "game_id": -1747176448,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "星の隊　オリヴィア",
+      "en": "Olivia (Astrum Unit)",
+      "fr": "Olivia (unité Astrum)",
+      "it": "Olivia (unità Astrum)",
+      "de": "Olivia (Astrum-Einheit)",
+      "es": "Olivia (unidad Astrum)",
+      "ru": "Оливия (отряд «Аструм»)",
+      "pl": "Olivia (Jednostka Astrum)",
+      "pt-BR": "Olivia (Unidade Astrum)",
+      "ko": "별 부대 올리비아",
+      "zh-Hant": "星辰隊　奧莉維亞",
+      "zh-Hans": "星之队　奥利维娅",
+      "ar": "أوليفيا (وحدة أستروم)",
+      "th": "โอลิเวีย (หน่วยแอสตรัม)",
+      "es-419": "Olivia (unidad Astrum)"
+    },
+    "level": 2,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "水底の宴",
+      "en": "A Feast in the Deep",
+      "fr": "Terreur des profondeurs",
+      "it": "Nel cuore della foresta",
+      "de": "Ein Festmahl in der Tiefe",
+      "es": "Banquete en las profundidades",
+      "ru": "Пир в чаще",
+      "pl": "Uczta w głębinach",
+      "pt-BR": "Um Banquete nas Profundezas",
+      "ko": "물속의 연회",
+      "zh-Hant": "水底的宴會",
+      "zh-Hans": "水底的宴会",
+      "ar": "وليمة في الأعماق",
+      "th": "งานฉลองใต้บาดาล",
+      "es-419": "Banquete en lo profundo"
+    },
+    "descriptions": {
+      "ja": "調査の最中、水面の向こう側に未知のモンスターを見た。不覚。仲\r\n間を守り応戦し、完全にターゲットとなってしまった。水のヴェー\r\nルをまとうモンスター、その撃退協力をどうか頼みたい。",
+      "en": "Spotted unknown monster beneath the water during\r\ninvestigation. Was careless. Fought to protect crew, but \r\nbecame target. Identifiable by its water-like veils.\r\nRequesting assistance to drive off the monster.",
+      "fr": "Monstre inconnu repéré sous l'eau pendant les recherches.\r\nImprudente, je l'ai affronté pour protéger l'équipe. Il nous\r\na pris pour cible. Monstre reconnaissable à ses voiles\r\nressemblant à de l'eau. Besoin de renfort pour le chasser.",
+      "it": "Durante le indagini, un mostro sconosciuto è stato visto\r\nsott'acqua. Non ho fatto attenzione. Ho lottato per proteggere\r\nla squadra, diventando il suo bersaglio. Si riconosce i suoi\r\nveli acquosi. Chiedo assistenza per scacciare il mostro.",
+      "de": "Bei Untersuchung unbekanntes Monster im Wasser gesichtet.\r\nWar unvorsichtig. Kämpfte, um Kameraden zu schützen,\r\nwurde aber selbst zum Ziel. Monster ist von einem wasser-\r\nartigen Schleier bedeckt. Bitte um Unterstützung beim\r\nVerjagen.",
+      "es": "Monstruo desconocido avistado al otro lado del agua\r\nen la investigación. Me descuidé. Luché para proteger\r\nal resto del grupo, pero ya nos tenía en el punto\r\nde mira. Se identifica por sus velos, como de agua.\r\nSolicito apoyo para ahuyentar al monstruo.",
+      "ru": "Во время исследования заметила под водой неизвестного\r\nмонстра. Была неосторожна. Пришлось сражаться, чтобы\r\nзащитить отряд. Монстр покрыт оболочкой из воды. Нужна\r\nпомощь, чтобы его прогнать.",
+      "pl": "Podczas śledztwa zauważyłam pod wodą\r\nnieznanego potwora. Byłam nieostrożna.\r\nWalcząc w obronie załogi, sama stałam się celem.\r\nPotwora można rozpoznać po jego wodnych zasłonach.\r\nProszę o pomoc w przepędzeniu tego monstrum.",
+      "pt-BR": "Avistei um monstro desconhecido do outro lado da água\r\ndurante a investigação. Vacilei. Lutei pra proteger amigos,\r\nmas virei alvo. Reconhecível por seus véus que parecem água.\r\nSolicitando ajuda para afugentar o monstro.",
+      "ko": "조사 중 수면 너머에서 미지의 몬스터를 봤다. 방심했다.\r\n동료를 지키며 싸웠지만 완전히 표적이 됐다. 물로 된\r\n베일을 두른 몬스터를 격퇴하는 데 협력해 줬으면 한다.",
+      "zh-Hant": "我們調查時在對岸看到了未知的魔物，一時大意輕敵。\r\n我為保護同伴而迎戰，完全成了牠的目標。希望你能\r\n協助我擊退這頭身上有液膜的魔物。",
+      "zh-Hans": "调查过程中，我们在对岸看到了未知的怪物。一时有些大意轻敌。\r\n我为保护同伴被迫迎战，完全成为了它的攻击目标。\r\n希望你能协助我击退这头披着液纱的怪物。",
+      "ar": "رصدتُ وحشًا مجهولًا تحت المياه أثناء الاستقصاء.\r\nتصرفتُ باستهتار. قاتلتُ لحماية الفريق، لكنني أصبحت\r\nالهدف. يمكن التعرف عليه من خلال وشاحه الشبيه\r\nبالماء. أطلبُ المساعدة لطرد هذا الوحش.",
+      "th": "พบมอนสเตอร์ไม่ทราบชนิดใต้น้ำระหว่างการสืบสวน \r\nฉันประมาทไปหน่อย พยายามต่อสู้เพื่อปกป้องทีม\r\nแต่กลับตกเป็นเป้าซะเอง มันมีจุดสังเกตคือมีม่านคล้ายน้ำ\r\nขอความช่วยเหลือเพื่อขับไล่มอนสเตอร์ตัวนี้ด้วย",
+      "es-419": "Monstruo desconocido avistado debajo del agua en la\r\ninvestigación. Fui descuidada. Luché para proteger al\r\nequipo, pero me convertí en objetivo. Se identifica por sus\r\nvelos acuosos. Solicito apoyo para ahuyentar al monstruo."
+    },
+    "chapter": null,
+    "sort": 9,
+    "objective": {
+      "kind": "repel",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 3
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 1467998976,
+            "count": 32
+          }
+        ]
+      },
+      "location": -859829056
+    },
+    "rewards": {
+      "zenny": 8280,
+      "hunter_rank_points": 90,
+      "guild_points": 45,
+      "items": [
+        {
+          "item_id": 26,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 28,
+          "amount": 2,
+          "chance": 14
+        },
+        {
+          "item_id": 54,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 59,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 67,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 622,
+          "amount": 1,
+          "chance": 22
         }
       ]
     }
@@ -1274,6 +1748,116 @@
           "item_id": 660,
           "amount": 1,
           "chance": 10
+        }
+      ]
+    }
+  },
+  {
+    "game_id": -1560088960,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 1,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "纏蛙チャタカブラの討伐",
+      "en": "Slimy Situation",
+      "fr": "Situation délicate",
+      "it": "Una situazione viscida",
+      "de": "Schleimige Situation",
+      "es": "Situación babosa",
+      "ru": "Скользкая ситуация",
+      "pl": "Niepewna sytuacja",
+      "pt-BR": "Situação Grudenta",
+      "ko": "전와 차타카브라 토벌",
+      "zh-Hant": "討伐纏蛙",
+      "zh-Hans": "讨伐缠蛙",
+      "ar": "وضع لزج",
+      "th": "วิกฤติเหนียวเหนอะ",
+      "es-419": "Situación babosa"
+    },
+    "descriptions": {
+      "ja": "近隣住民の救助および周囲の安全確保のため、チャタカブラの\r\n討伐を要請します。任務の遂行が難しい場合は、救難信号で\r\nサポートハンターや他のハンターを呼ぶことができますよ。",
+      "en": "To ensure the safety of the people in this area, the Guild\r\nrequests that you slay this Chatacabra. If you feel\r\noverwhelmed, use an SOS Flare to call for backup.",
+      "fr": "Pour garantir la sécurité des personnes présentes dans\r\nla zone, la Guilde te demande d'éliminer ce Chatacabra.\r\nEn cas de difficulté, utilise une fusée de détresse pour\r\nappeler des renforts.",
+      "it": "Per garantire la sicurezza della popolazione della zona,\r\nla Gilda ti chiede di abbattere questo Chatacabra. Se sei\r\nin difficoltà, usa un razzo SOS per chiamare dei rinforzi.",
+      "de": "Um die Sicherheit der Menschen in diesem Gebiet zu gewähr-\r\nleisten, möchte die Gilde, dass du den Chatacabra erlegst.\r\nNutze ein Not-Leuchtzeichen, um Verstärkung zu rufen, wenn\r\ndu überfordert bist.",
+      "es": "Para garantizar la seguridad de las gentes de esta zona,\r\nel gremio te pide que abatas al Chatacabra. Si no lo tienes\r\nclaro, lanza una bengala de auxilio para pedir refuerzos.",
+      "ru": "Гильдия поручает вам уничтожить чатакабру, представляющего\r\nопасность для местных жителей. Если почувствуете, что не\r\nсправляетесь, подайте сигнал SOS.",
+      "pl": "Aby zapewnić bezpieczeństwo na tym obszarze,\r\nGildia nakazuje ci zgładzenie Chatacabry.\r\nJeśli to wyzwanie cię przerośnie, użyj flary alarmowej,\r\naby wezwać wsparcie.",
+      "pt-BR": "Para garantir a segurança do povo nesta área, a Guilda pede\r\nque você abata este Chatacabra. Caso tenha dificuldade,\r\nuse o Sinalizador SOS para pedir ajuda.",
+      "ko": "인근 주민 구조와 주변 안전 확보를 위해,\r\n차타카브라 토벌을 요청합니다.\r\n임무 수행이 어려울 경우에는 구조신호로\r\n서포트 헌터나 다른 헌터를 부를 수 있습니다.",
+      "zh-Hant": "為救助附近居民及保障周邊安全，在此委託你討伐纏蛙。\r\n若任務不易完成，可用救難信號找來支援獵人或其他獵人。",
+      "zh-Hans": "为了救助附近居民并保障周边安全，公会要求你讨伐缠蛙。\r\n如果难以完成任务，可以用救难信号呼叫支援猎人或者其他猎人。",
+      "ar": "لضمان سلامة الناس في هذه المنطقة، تطلب منكَ\r\nالرابطة ذبح (تشاتاكابرا). إذا شعرتَ بالإرهاق\r\nيمكن استخدام إشارة الاستغاثة لطلب الدعم.",
+      "th": "กิลด์ขอให้คุณสังหารชาตาคาบราเพื่อให้ผู้คนในพื้นที่นี้\r\nปลอดภัย หากคุณรู้สึกว่าไม่ไหวให้ใช้พลุไฟ SOS เพื่อ\r\nเรียกกำลังเสริม",
+      "es-419": "Para garantizar la seguridad de la gente en esta zona,\r\nel gremio te pide que abatas a este Chatacabra. Si esto te\r\nsobrepasa, usa una bengala de auxilio para pedir refuerzos."
+    },
+    "chapter": null,
+    "sort": 0,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 1
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 33,
+            "count": 1
+          }
+        ]
+      },
+      "location": -1226157568
+    },
+    "rewards": {
+      "zenny": 3960,
+      "hunter_rank_points": 50,
+      "guild_points": 25,
+      "items": [
+        {
+          "item_id": 13,
+          "amount": 1,
+          "chance": 12
+        },
+        {
+          "item_id": 26,
+          "amount": 2,
+          "chance": 22
+        },
+        {
+          "item_id": 57,
+          "amount": 1,
+          "chance": 22
+        },
+        {
+          "item_id": 58,
+          "amount": 1,
+          "chance": 22
+        },
+        {
+          "item_id": 67,
+          "amount": 2,
+          "chance": 22
         }
       ]
     }
@@ -2398,6 +2982,121 @@
     }
   },
   {
+    "game_id": -1197594880,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 3,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "不穏の開闢",
+      "en": "An Ominous Encounter",
+      "fr": "Rencontre inquiétante",
+      "it": "Un incontro funesto",
+      "de": "Eine ominöse Begegnung",
+      "es": "Un encuentro inquietante",
+      "ru": "Зловещая встреча",
+      "pl": "Złowieszcze spotkanie",
+      "pt-BR": "Um Encontro Sinistro",
+      "ko": "불길한 개벽",
+      "zh-Hant": "焦慮的開端",
+      "zh-Hans": "不祥的邂逅",
+      "ar": "مواجهة مشؤومة",
+      "th": "ประจันหน้ากับลางร้าย",
+      "es-419": "Un encuentro ominoso"
+    },
+    "descriptions": {
+      "ja": "守人の里捜索中にて白いドシャグマと遭遇しました。あれは確かに\r\nドシャグマに見えますが、異様な行動が多々見受けられます。本当\r\nに私達の知っているモンスターなのでしょうか？",
+      "en": "We encountered a white Doshaguma while searching the\r\nKeepers' Vigil. That is, it looked like a Doshaguma, but\r\nits behavior was...strange. Was it really a Doshaguma?",
+      "fr": "Nous sommes tombés sur un Doshaguma blanc en cherchant\r\nle village des Veilleurs. Enfin, ça y ressemblait, mais son\r\ncomportement était... étrange. Était-ce bien un Doshaguma ?",
+      "it": "Durante le nostre ricerche presso la Veglia dei Custodi, abbiamo\r\navvistato un Doshaguma bianco. Beh, sembrava un Doshaguma,\r\nma il suo comportamento era... strano. Lo era davvero?",
+      "de": "Auf der Suche nach der Wiege der Hüter sind wir auf einen\r\nweißen Doshaguma gestoßen. Das heißt, er sah aus wie ein\r\nDoshaguma, aber er verhielt sich... seltsam. War es wirklich\r\neiner?",
+      "es": "Mientras buscábamos la Atalaya de los Vigilantes,\r\nnos encontramos un Doshaguma blanco. Parecía un\r\nDoshaguma, pero se comportaba de forma... extraña.\r\n¿Era realmente un Doshaguma?",
+      "ru": "Мы столкнулись с белым дошагумой, осматривая\r\nфорпост Хранителей. Точнее, монстр выглядел как\r\nдошагума, но вёл себя… странно. Дошагума ли это?",
+      "pl": "Przeszukując Wartę Stróżów, natknęliśmy się na białego\r\nDoshagumę. To znaczy wyglądał jak Doshaguma, ale\r\nzachowywał się... dziwnie. Czy to na pewno był Doshaguma?",
+      "pt-BR": "Encontramos um Doshaguma branco enquanto vasculhávamos\r\na Vigília dos Protetores. Quer dizer, parecia um Doshaguma,\r\nmas agia de forma... estranha. Era mesmo um Doshaguma?",
+      "ko": "수호자 마을 수색 중에 하얀 도샤구마와 마주쳤습니다.\r\n도샤구마처럼 생기긴 했지만, 행동에 이상한 점이 많아요.\r\n정말 우리가 아는 몬스터가 맞을까요?",
+      "zh-Hant": "我們在搜索守護者村莊時遇到了白色的闢獸。那看起來確實是\r\n闢獸，但行為卻顯得相當異常，那真的是我們知道的魔物嗎？",
+      "zh-Hans": "我们在搜索守护者村时，遭遇了白色的辟兽。\r\n从外观上来看确实是辟兽，但行为却多有异常之处。\r\n它真的是我们熟知的那种怪物吗？",
+      "ar": "لقد صادفنا (دوشاغوما) أبيض اللون أثناء البحث\r\nفي حامية الحُراس. بعبارة أخرى، كان يبدو مثل (دوشاغوما)،\r\nلكن سلوكه كان... غريبًا. هل كان حقًا (دوشاغوما)؟",
+      "th": "เราได้เผชิญหน้ากับโดชากุมาสีขาวขณะค้นหมู่บ้านผู้พิทักษ์\r\nนั่นแหละ มันดูเหมือนโดชากุมา แต่พฤติกรรมค่อนข้าง...\r\nแปลก ใช่โดชากุมาจริงเหรอ",
+      "es-419": "Mientras buscábamos la vigía de los Protectores, nos\r\nencontramos un Doshaguma blanco. Parecía un Doshaguma,\r\npero se comportaba de forma... extraña. ¿Era un Doshaguma?"
+    },
+    "chapter": null,
+    "sort": 19,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 5
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -1916429696,
+            "count": 1
+          }
+        ]
+      },
+      "location": 327401792
+    },
+    "rewards": {
+      "zenny": 7920,
+      "hunter_rank_points": 112,
+      "guild_points": 37,
+      "items": [
+        {
+          "item_id": 156,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 439,
+          "amount": 1,
+          "chance": 10
+        },
+        {
+          "item_id": 607,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 619,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 623,
+          "amount": 1,
+          "chance": 22
+        },
+        {
+          "item_id": 664,
+          "amount": 1,
+          "chance": 23
+        }
+      ]
+    }
+  },
+  {
     "game_id": -1172227456,
     "kind": "optional",
     "client_names": {
@@ -2623,6 +3322,121 @@
     }
   },
   {
+    "game_id": -1051980800,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 3,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "古都の番人",
+      "en": "Watcher of the Ancient Capital",
+      "fr": "Sentinelle de l'ancienne capitale",
+      "it": "Sorvegliante dell'antica capitale",
+      "de": "Wächter der uralten Hauptstadt",
+      "es": "Vigilante de la capital primigenia",
+      "ru": "Смотритель древней столицы",
+      "pl": "Obserwator Starożytnej Stolicy",
+      "pt-BR": "Vigia da Capital Ancestral",
+      "ko": "고도의 파수꾼",
+      "zh-Hant": "古都的守衛",
+      "zh-Hans": "古都的守卫",
+      "ar": "مراقب العاصمة القديمة",
+      "th": "ผู้เฝ้านครหลวง โบราณ",
+      "es-419": "Vigía de la capital ancestral"
+    },
+    "descriptions": {
+      "ja": "竜都内を生態系調査中に護竜オドガロン亜種と遭遇、警備用として\r\n造られたモンスターから逃れ隠れることは不可能です。安全確保及\r\nび調査続行のため、護竜オドガロン亜種の討伐を要請します。",
+      "en": "While surveying the ecology within Wyveria, we encountered\r\nan extremely territorial Guardian Ebony Odogaron. Fleeing\r\nor hiding from this beast is not an option. The Guild\r\nrequests that you slay it to ensure the safety of the area.",
+      "fr": "Alors qu'on étudiait l'écologie de Wyveria, on est tombés\r\nsur un Odogaron désastre Gardien très territorial.\r\nPas moyen de fuir ou de se cacher de lui. La Guilde\r\nte demande de l'éliminer pour sécuriser la zone.",
+      "it": "Durante gli studi sull'ecologia di Wyveria, abbiamo\r\nincrociato un Odogaron d'ebano guardiano. Fuggire o\r\nnascondersi da questa bestia non è un'opzione. La Gilda\r\nrichiede la sua caccia per mettere in sicurezza la zona.",
+      "de": "Beim Erkunden der Ökologie in Wyveria trafen wir auf einen\r\nextrem territorialen Wächter-Vulkan-Odogaron. Flucht oder\r\nVerstecken sind keine Optionen. Die Gilde bittet dich, ihn\r\nzu erlegen, um die Sicherheit des Gebiets zu gewährleisten.",
+      "es": "Al investigar la ecología de Wyveria, nos topamos con\r\nun Odogaron Ébano Guardián increíblemente territorial.\r\nHuir u ocultarnos de la bestia no es para nada factible.\r\nEl gremio solicita que lo elimines para asegurar la zona.",
+      "ru": "Изучая экосистему Виверии, мы повстречали крайне\r\nагрессивного эбенового одогарона-стража. Сбежать или\r\nскрыться от этого монстра не получится. Гильдия запрашивает\r\nего уничтожение для обеспечения безопасности экспедиции.",
+      "pl": "Podczas badania ekologii w Wiwerii natknęliśmy się\r\nna niezwykle terytorialnego Hebanowego Odogarona\r\nStrażnika. Ucieczka ani ukrycie się nie wchodzą w grę.\r\nGildia nakazuje ci zgładzić potwora, aby zapewnić\r\nbezpieczeństwo na tym obszarze.",
+      "pt-BR": "Enquanto investigávamos a ecologia de Serperia, encontramos\r\num Odogaron Negro Guardião extremamente territorial.\r\nFugir ou tentar se esconder desta fera não é uma opção.\r\nA Guilda pede que você o abata para proteger a área.",
+      "ko": "용도 생태계 조사 중에 수호룡 오도가론 아종과 마주쳤습니다.\r\n경비용 몬스터에게서 도망칠 수는 없어요. 안전 확보 및\r\n조사 재개를 위해 수호룡 오도가론 아종 토벌을 요청합니다.",
+      "zh-Hant": "我們在龍都裡調查生態系時遇到了護兇爪龍。由於牠是用於警備的\r\n人造魔物，所以我們不可能逃過牠。為了確保安全及繼續調查，\r\n請你前往討伐牠。",
+      "zh-Hans": "调查龙都生态系统时，我们遭遇了护凶爪龙。\r\n它是用于警卫的人造怪物，我们不可能逃得过它。\r\n为了保障安全并继续调查，公会要求你讨伐护凶爪龙。",
+      "ar": "أثناء المسح البيئي داخل وايفيريا،\r\nواجهنا وحشًا حارسًا إقليميًا شرسًا؛ (أودوغارون) أسمر حارس.\r\nالهروب أو الاختباء من هذا الوحش ليس خيارًا.\r\nتطلب منكَ الرابطة ذبحه لضمان سلامة المنطقة.",
+      "th": "ขณะสำรวจสภาพแวดล้อมในไววีเรีย เราก็พบการ์เดียน\r\nเอโบนีโอโดการอนที่หวงอาณาเขตมาก เราไม่มีทางหนี\r\nหรือซ่อนตัวจากสัตว์ร้ายตัวนี้ได้เลย ทางกิลด์จึงขอให้คุณ\r\nสังหารมันเพื่อทำให้พื้นที่แถบนี้ปลอดภัย",
+      "es-419": "Al investigar la ecología de Wyveria, nos topamos con un\r\nOdogaron Ébano Guardián extremadamente territorial.\r\nHuir u ocultarnos de la bestia no es una opción.\r\nEl gremio solicita que lo abatas para asegurar la zona."
+    },
+    "chapter": null,
+    "sort": 24,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 6
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 1663995904,
+            "count": 1
+          }
+        ]
+      },
+      "location": 327401792
+    },
+    "rewards": {
+      "zenny": 7560,
+      "hunter_rank_points": 120,
+      "guild_points": 40,
+      "items": [
+        {
+          "item_id": 156,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 439,
+          "amount": 1,
+          "chance": 10
+        },
+        {
+          "item_id": 454,
+          "amount": 1,
+          "chance": 23
+        },
+        {
+          "item_id": 607,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 619,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 623,
+          "amount": 1,
+          "chance": 22
+        }
+      ]
+    }
+  },
+  {
     "game_id": -1022850752,
     "kind": "optional",
     "client_names": {
@@ -2733,6 +3547,121 @@
           "item_id": 622,
           "amount": 1,
           "chance": 22
+        }
+      ]
+    }
+  },
+  {
+    "game_id": -839564480,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 1,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "砂海原のバーラハーラ",
+      "en": "Balahara of the Sandsea",
+      "fr": "Balahara des sables",
+      "it": "Balahara del mare di sabbia",
+      "de": "Balahara der Sandsee",
+      "es": "El Balahara de las dunas",
+      "ru": "Балахары песчаного моря",
+      "pl": "Balahara z Morza Piasku",
+      "pt-BR": "Balahara do Mar d'Areia",
+      "ko": "모래 바다의 발라하라",
+      "zh-Hant": "沙海原的沙海龍",
+      "zh-Hans": "沙海原的沙海龙",
+      "ar": "بالاهارا وحش بحر الرمال",
+      "th": "บาลาฮาราแห่ง ทะเลทราย",
+      "es-419": "Balahara del Mararena"
+    },
+    "descriptions": {
+      "ja": "先駆け衆のリーダーがバーラハーラから逃走中に負傷、彼の匂いを\r\n覚えたバーラハーラがクナファ村に押し寄せる恐れがあります。人\r\n命救助及び村の安全確保のためバーラハーラの狩猟を要請します。",
+      "en": "The Vanguard leader was injured by Balahara while fleeing.\r\nThe monsters unfortunately picked up his scent, which will\r\nlead them straight to Kunafa. Please go hunt them, for\r\neveryone's safety.",
+      "fr": "Le chef de l'avant-garde a été blessé par des Balahara\r\nalors qu'il tentait de leur échapper. Les monstres se\r\nsouviennent de son odeur, et il y a des chances pour\r\nqu'ils la suivent jusqu'à Kunafa. Chasse-les pour sauver\r\nZatoh et assurer la sécurité du village.",
+      "it": "Il capo dell'Avanguardia è stato ferito dai Balahara durante la fuga.\r\nPurtroppo i mostri ne hanno percepito l'odore, che li condurrà\r\ndritti a Kunafa. Ti invito a dargli la caccia per la sicurezza di tutti.",
+      "de": "Der Anführer der Vorhut wurde auf der Flucht vor einem\r\nRudel Balahara verwundet. Leider haben die Monster seine\r\nWitterung aufgenommen und die Gefahr ist groß, dass sie\r\nihr bis nach Kunafa folgen. Das muss verhindert werden.",
+      "es": "Mientras huía, unos Balahara hirieron al líder de la Vanguardia.\r\nPor desgracia, los monstruos le han seguido el rastro y\r\nlos guiará hasta Kunafa. Cázalos, por el bien de todos.",
+      "ru": "Предводитель Авангарда пострадал, спасаясь от балахар.\r\nК несчастью, монстры запомнили его запах, и он может\r\nвывести их к Кунафе. Победите балахар, чтобы защитить людей.",
+      "pl": "Podczas ucieczki Balahary zraniły przywódcę\r\nstraży przedniej. Niestety potwory złapały jego trop,\r\nco zaprowadzi je prosto do Kunafy. Proszę, upoluj je,\r\ndla bezpieczeństwa wszystkich.",
+      "pt-BR": "O líder da Vanguarda é ferido durante a fuga. Infelizmente,\r\nos monstros sentiram o cheiro dele, o que vai levá-los\r\ndiretamente a Kunafa. Pela segurança de todos, cace-os.",
+      "ko": "선봉대 리더가 발라하라에게서 도망치다 다쳤습니다. 리더의 냄새를\r\n기억한 발라하라가 쿠나파 마을을 공격할 우려가 있어요. 인명\r\n구조 및 안전 확보를 위해 발라하라 사냥을 요청합니다.",
+      "zh-Hant": "衝鋒隊的隊長為了甩掉沙海龍的追擊而受傷，沙海龍還記住了\r\n他的氣味，可能會襲擊庫納法村，為了確保居民和村莊的安全，\r\n請狩獵沙海龍。",
+      "zh-Hans": "先锋团长在摆脱沙海龙追击的途中负伤。沙海龙记住了他的气味，\r\n很有可能会直奔库纳法村。\r\n为了确保村民及村庄的安全，公会要求你狩猎沙海龙。",
+      "ar": "أُصيب قائد الطليعة على يد (بالاهارا) أثناء فراره.\r\nللأسف التقطت الوحوش رائحته، الأمر الذي سيقودها مباشرةً\r\nإلى (كُنافة). يُرجى الذهاب لاصطيادها،\r\nمن أجل سلامة الجميع.",
+      "th": "หัวหน้ากลุ่มแนวหน้าถูกบาลาฮาราทำร้ายขณะหลบหนี\r\nโชคร้ายที่มอนสเตอร์ได้กลิ่นเขา ซึ่งจะนำพวกมันตรงไปที่\r\nคูนาฟา โปรดล่าพวกมันเพื่อความปลอดภัยของทุกคน",
+      "es-419": "El líder de la vanguardia fue herido mientras huía de unos\r\nBalahara. Por desgracia, los Balahara le siguieron el rastro\r\ny los guiará hasta Kunafa. Cázalos, por el bien de todos."
+    },
+    "chapter": null,
+    "sort": 7,
+    "objective": {
+      "kind": "hunt",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 2
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 16,
+            "count": 1
+          }
+        ]
+      },
+      "location": -1226157568
+    },
+    "rewards": {
+      "zenny": 4320,
+      "hunter_rank_points": 60,
+      "guild_points": 30,
+      "items": [
+        {
+          "item_id": 13,
+          "amount": 1,
+          "chance": 14
+        },
+        {
+          "item_id": 26,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 28,
+          "amount": 1,
+          "chance": 22
+        },
+        {
+          "item_id": 53,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 58,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 67,
+          "amount": 2,
+          "chance": 15
         }
       ]
     }
@@ -2968,6 +3897,116 @@
           "item_id": 623,
           "amount": 1,
           "chance": 22
+        }
+      ]
+    }
+  },
+  {
+    "game_id": -715568704,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 4,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "狂おしきは影の調べ",
+      "en": "Investigating the Frenzied Shadow",
+      "fr": "Enquêter sur l'ombre en furie",
+      "it": "Indagine sull'ombra frenetica",
+      "de": "Rasender Schatten",
+      "es": "Estudio de la sombra colérica",
+      "ru": "Отыщите бешеную Тень",
+      "pl": "Na tropie Oszalałego Cienia",
+      "pt-BR": "Investigando a Sombra Colérica",
+      "ko": "광기의 그림자 조사",
+      "zh-Hant": "瘋狂的影之旋律",
+      "zh-Hans": "疯狂的影之旋律",
+      "ar": "استقصاء الظل المسعور",
+      "th": "การตรวจสอบเงา บ้าคลั่ง",
+      "es-419": "Investigación de la sombra colérica"
+    },
+    "descriptions": {
+      "ja": "狂竜症と思われるネルスキュラの個体を確認。場所は竜谷の跡地。\r\nこのまま放置しておくと、禁足地全域へ影響が広がる可能性があり\r\nます。急ぎネルスキュラの狩猟を要請します。",
+      "en": "There's been a sighting of a Nerscylla thought to be infected\r\nwith the Frenzy in Wounded Hollow. Please hunt it quickly\r\nbefore it endangers other areas of the Forbidden Lands.",
+      "fr": "Une Nerscylla vraissemblablement contaminée par le virus\r\nde la Furie a été aperçue au Vallon meurtri. Chasse-la\r\nrapidement avant qu'elle ne mette en péril d'autres zones\r\ndes Terres interdites.",
+      "it": "All'interno della Valle trafitta è stato avvistato un Nerscylla che\r\nsembra essere affetto dalla frenesia. Bisogna dargli la caccia\r\nprima che metta a rischio le altre zone delle Terre proibite.",
+      "de": "Im Klauenriss wurde eine Nerscylla gesichtet, die mit der\r\nRaserei infiziert zu sein scheint. Bitte erjage sie möglichst\r\nbald, bevor sie andere Gebiete des Verbotenen Landes in\r\nGefahr bringt.",
+      "es": "Se ha avistado a un Nerscylla, posiblemente infectado con\r\nla cólera, en el Hoyo de los heridos. Cázalo rápido, antes\r\nde que ponga en peligro otras zonas de las Tierras Prohibidas.",
+      "ru": "В Изувеченной лощине обнаружена нерскилла\r\nс признаками бешенства. Победите её как можно\r\nскорее, чтобы защитить от вируса Запретную землю.",
+      "pl": "W Dolinie Ran zauważono Nerscyllę, który prawdopodobnie\r\nzostał zarażony szałem. Proszę, upoluj go szybko, zanim\r\nzagrozi innym obszarom Zakazanych Ziem.",
+      "pt-BR": "Uma Nerscylla que pode estar infectada com o vírus da\r\nCólera foi avistada no Vão Ferido. Cace-a rapidamente,\r\nantes que ela coloque outras áreas das Terras Proibidas\r\nem perigo.",
+      "ko": "광룡증으로 추측되는 네르스큐라 개체 확인. 위치는\r\n용곡의 터. 이대로 두면 금지된 땅 전체에 영향을 줄\r\n수도 있습니다. 긴급히 네르스큐라 사냥을 요청합니다.",
+      "zh-Hant": "已確認疑似感染狂龍症的影蜘蛛出現，地點是龍谷遺址。如果放著\r\n不管，病毒有可能會擴散到整個封禁之地。請你立即前往狩獵牠。",
+      "zh-Hans": "已发现疑似感染狂龙症的影蜘蛛个体，位于龙谷遗址。\r\n若置之不理，其影响恐怕会扩散至封禁之地全域。\r\n公会紧急要求你狩猎影蜘蛛。",
+      "ar": "كانت هناك حالات رصد لوحش (نيرسكيلا)\r\nيُعتقد أنه موبوء بالجنون في الوادي الجريح. يُرجى اصطياده بسرعة\r\nقبل أن يهدد مناطق أخرى في الأراضي المحظورة.",
+      "th": "มีคนพบเห็นเนอร์ซิลลาที่ดูเหมือนจะติดเชื้อบ้าคลั่งในหุบเขาร้าวราน\r\nโปรดออกล่ามันโดยเร็วก่อนที่จะเป็นภัยต่อพื้นที่อื่นๆ ในดินแดน\r\nต้องห้าม",
+      "es-419": "Se avistó a un Nerscylla, tal vez infectado con la cólera,\r\nen el Valle Lacerado. Cázalo rápido, antes de que\r\nponga en peligro otras zonas de las Tierras Prohibidas."
+    },
+    "chapter": null,
+    "sort": 32,
+    "objective": {
+      "kind": "hunt",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 15
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -1363370496,
+            "count": 1
+          }
+        ]
+      },
+      "location": 1181994624
+    },
+    "rewards": {
+      "zenny": 18000,
+      "hunter_rank_points": 780,
+      "guild_points": 234,
+      "items": [
+        {
+          "item_id": 156,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 490,
+          "amount": 1,
+          "chance": 20
+        },
+        {
+          "item_id": 606,
+          "amount": 1,
+          "chance": 25
+        },
+        {
+          "item_id": 619,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 624,
+          "amount": 1,
+          "chance": 25
         }
       ]
     }
@@ -3766,6 +4805,236 @@
         },
         {
           "item_id": 623,
+          "amount": 1,
+          "chance": 22
+        }
+      ]
+    }
+  },
+  {
+    "game_id": -325310016,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊アルマ　代筆",
+      "en": "Alma (On behalf of Rove)",
+      "fr": "Alma (pour Ronin)",
+      "it": "Alma (per l'Errante)",
+      "de": "Alma (im Auftrag von Rokko)",
+      "es": "Alma (en nombre de Rante)",
+      "ru": "Альма (по поручению Странника)",
+      "pl": "Alma (w imieniu Włóczykota)",
+      "pt-BR": "Alma (Em nome de Vagante)",
+      "ko": "새 부대 알마 대필",
+      "zh-Hant": "飛鳥隊　阿爾瑪　代筆",
+      "zh-Hans": "鸟之队 阿尔玛　代笔",
+      "ar": "ألما (نيابة عن روف)",
+      "th": "อัลมา (พูดแทนโรฟ)",
+      "es-419": "Alma (de parte de Rante)"
+    },
+    "level": 2,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "沈黙、狡猾、暗殺者の調べ",
+      "en": "The Quiet, Cunning Assassin",
+      "fr": "L'assassin silencieux et rusé",
+      "it": "L'assassino silenzioso e astuto",
+      "de": "Die hinterhältige Assassine",
+      "es": "La asesina silenciosa",
+      "ru": "Тихий и коварный убийца",
+      "pl": "Cichy, przebiegły oprawca",
+      "pt-BR": "A Assassina Quieta e Astuta",
+      "ko": "침묵, 교활, 암살자의 모든 것",
+      "zh-Hant": "沉默、狡猾、暗殺者的旋律",
+      "zh-Hans": "沉默、狡猾、暗杀者的旋律",
+      "ar": "القاتل الهادئ الماكر",
+      "th": "นักฆ่าผู้เงียบงันและ เจ้าเล่ห์",
+      "es-419": "El asesino astuto y silencioso"
+    },
+    "descriptions": {
+      "ja": "お前か、大蜘蛛よ。そうか、これが私の死か…。（中略）いや…や\r\nはり私は生きたい。（中略）ああ、新たな死が来たか。それとも救\r\nいか？　いっそどちらが選ばれるか運命に任せてみるか。",
+      "en": "It's that giant spider. So this is my death... Nay, life would be\r\npreferred. Oh, has a new death come for me? Or is it my\r\nsalvation? I shall leave it to fate.",
+      "fr": "C'est cette araignée géante. Je mourrai donc ainsi...\r\nNon, je préférerais la vie. Oh, une nouvelle mort est-elle\r\nvenue pour moi, ou bien est-ce mon salut ?\r\nLe sort en décidera.",
+      "it": "Ecco l'immenso ragno. Dunque, è giunta la mia ora... \r\nNo, il mio cuore anela ancora la vita. \r\nOh, un nuovo oscuro presagio si avvicina? O forse\r\nè la mia salvezza? Lascerò che sia il fato a decidere.",
+      "de": "Seid Ihr es, große Spinne? Seid Ihr mein Tod? Die Starken\r\nfressen die Schwachen, so ist die Natur. [...] Ich bereue nichts.\r\nNein, selbst ich würde mein Verderben gern umgehen. Es gibt\r\nnoch so viel zu sehen. [...] Liegt der Drang zu leben nicht in\r\nder Natur des Lebens? Ah, nun grüßt mich der Tod in neuem\r\nGewand. Oder seid ihr meine [Kürzung aufgrund Platzmangels]",
+      "es": "Se trata de la araña gigante. Así que así muero...\r\nMas la vida me gustaría conservar. Ah, ¿me ha\r\nalcanzado una nueva muerte? ¿O mi salvación?\r\nLo dejaré en manos del destino.",
+      "ru": "Гигантский паук. Значит, пришла моя смерть… Нет,\r\nпредпочту пожить ещё. О, а что принесут мне они?\r\nТоже смерть? Или спасение? Я приму свою судьбу.",
+      "pl": "To ten wielki pająk. Czyli spotyka mnie śmierć... Ech,\r\nwolałbym życie. Och, czy oczekuje mnie nowa śmierć?\r\nA może to moje zbawienie? Niech los zdecyduje.",
+      "pt-BR": "És tu, aranha gigante. Então, esta é a minha morte...\r\nNão, eu anseio pela vida. Ah, uma nova morte se aproxima?\r\nOu será a minha salvação? O destino dirá.",
+      "ko": "너인가, 큰 거미여. 그래, 이게 내 죽음인가... (중략) 아니...\r\n역시 나는 살고 싶다. (중략) 아, 새로운 죽음이 찾아왔군. 아니\r\n면 구원인가? 아예 어느 쪽이 선택될지 운명에 맡겨 봐야겠군.",
+      "zh-Hant": "是你啊，大蜘蛛。這樣啊，這就是等待我的死亡啊……（中略）\r\n不……我還是想活下去。（中略）啊，來者可是新的死神？\r\n還是我的救星？哪邊會選中我，就交給命運決定吧。",
+      "zh-Hans": "竟是你啊，大蜘蛛。原来如此，这便是我的死法吗……\r\n（略）不，我依然渴望生存。\r\n（略）啊，来者可是新的死兆？亦或我之救星？\r\n索性就交与命运选择吧。",
+      "ar": "إنه ذلك العنكبوت الضخم. إذن هذه هي نهايتي... لا، أريد أن أعيش.\r\nهل جاء موت جديد ليسلب حياتي؟\r\nأم أن هذا خلاصي؟ سأترك الأمر للقدر.",
+      "th": "เจ้าแมงมุมยักษ์ตัวนั้นเอง ความตายมาเยือนข้าแล้วสินะ... ไม่เอา\r\nข้ายังอยากมีชีวิตอยู่ โธ่ ข้าจะต้องเผชิญหน้ากับความตายอีกครั้งหรือนี่\r\nหรือข้าจะมีหนทางรอด ให้เป็นเรื่องของโชคชะตาก็แล้วกัน",
+      "es-419": "Se trata de la araña gigante. Así que así muero... Mas la\r\nvida me gustaría conservar. Ah, ¿me ha alcanzado una nueva\r\nmuerte? ¿O mi salvación? Lo dejaré en manos del destino."
+    },
+    "chapter": null,
+    "sort": 15,
+    "objective": {
+      "kind": "hunt",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 4
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -1363370496,
+            "count": 1
+          }
+        ]
+      },
+      "location": 1182228864
+    },
+    "rewards": {
+      "zenny": 6120,
+      "hunter_rank_points": 65,
+      "guild_points": 32,
+      "items": [
+        {
+          "item_id": 26,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 28,
+          "amount": 2,
+          "chance": 14
+        },
+        {
+          "item_id": 54,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 59,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 67,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 622,
+          "amount": 1,
+          "chance": 22
+        }
+      ]
+    }
+  },
+  {
+    "game_id": -270805888,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 2,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "激熱！　赫猿獣アジャラカン",
+      "en": "Ajarakan Ablaze",
+      "fr": "Les Ajarakan s'enflamment",
+      "it": "Ajarakan infuocato",
+      "de": "Ajarakan in Flammen",
+      "es": "Ajarakan ardiente",
+      "ru": "Взбешённые ажараканы",
+      "pl": "Rozpalony Ajarakan",
+      "pt-BR": "Ajarakan Inflamado",
+      "ko": "이글이글! 혁원수 아자라칸",
+      "zh-Hant": "滾燙的赫猿獸",
+      "zh-Hans": "狂热的赫猿兽",
+      "ar": "أجاراكان هائج",
+      "th": "อาจาราคานบันดาล โทสะ",
+      "es-419": "Ajarakan ardiente"
+    },
+    "descriptions": {
+      "ja": "大地の背骨損傷部分の修理により油涌き谷に異常気象が発生、興奮\r\n状態となった数頭のアジャラカンがアズズへと迫っています。アズ\r\nズ守護のため、アジャラカンの狩猟を要請します。",
+      "en": "Mending the Landspine has caused Inclemency to occur\r\nin Oilwell Basin and now a number of Ajarakan are attacking\r\nAzuz. Please go hunt them to ensure the village's safety.",
+      "fr": "La réparation de l'Échine terrestre a provoqué\r\nune anomalie dans le Bassin pétrolier et plusieurs\r\nAjarakan attaquent maintenant Azuz. Pars les\r\nchasser pour protéger le village.",
+      "it": "La riparazione del Dorso della terra ha provocato le intemperie\r\nnel Bacino petrolifero e ora diversi Ajarakan stanno attaccando\r\nAzuz. Dagli la caccia per garantire la sicurezza del villaggio.",
+      "de": "Nach der Reparatur des Landgrats kommt es im Ölquellbecken\r\nzu einem Extremwetterereignis und nun wird Azuz von Ajara-\r\nkan angegriffen. Bitte jage sie, um das Dorf zu schützen.",
+      "es": "Al reparar el Dorso terrestre, una inclemencia ha azotado\r\nla Cuenca Oleosa y ahora varios Ajarakan están atacando\r\nAzuz. Cázalos para que la aldea esté a salvo.",
+      "ru": "После восстановления Хребта земли на Нефтяную\r\nнизину обрушилось ненастье, и теперь на Азуз\r\nнападают ажараканы. Победите их, чтобы спасти\r\nжителей деревни.",
+      "pl": "Naprawa Kręgosłupa Ziemi spowodowała wystąpienie\r\nniepogody w Kotlinie Oleju i teraz stado Ajarakanów\r\natakuje Azuz. Upoluj je, żeby zapewnić\r\nbezpieczeństwo wiosce.",
+      "pt-BR": "Consertar o Dorso da Terra causou a Intempérie na Bacia\r\nOleídea e agora vários Ajarakan estão atacando Azuz.\r\nCace-os para garantir a segurança da aldeia.",
+      "ko": "대지의 척추 수리로 기름 솟는 계곡에 기상 이변이 발생해\r\n흥분한 아자라칸 몇 마리가 아즈즈로 오고 있습니다.\r\n아즈즈를 지키기 위해 아자라칸 사냥을 요청합니다.",
+      "zh-Hant": "大地脊骨的損傷部分修理好了，令湧油山谷出現異常天氣，\r\n數頭亢奮狀態的赫猿獸正逼近阿茲茲。為保護阿茲茲，請狩獵\r\n牠們。",
+      "zh-Hans": "随着大地脊梁的损伤部分被修复，涌油谷出现了极端天气。\r\n数头陷入兴奋状态的赫猿兽正在逼近阿孜兹。为了保护阿孜\r\n兹村，请狩猎赫猿兽。",
+      "ar": "أدى إصلاح ركيزة الأرض إلى حدوث تقلبات\r\nجوية في حوض آبار النفط والآن\r\nيهاجم عدد من وحوش (أجاركان) (آزوز).\r\nيُرجى الذهاب لاصطيادها لضمان سلامة القرية.",
+      "th": "การซ่อมสันหลังพิภพก่อให้เกิดสภาพอากาศแปรปรวนใน\r\nแอ่งบ่อน้ำมัน และตอนนี้อาจาราคานจำนวนมากกำลังโจมตี\r\nอาซุส โปรดไปล่าพวกมันเพื่อให้หมู่บ้านปลอดภัย",
+      "es-419": "Al reparar la Espina de Tierra, una inclemencia azotó la\r\nCuenca Oleosa y ahora varios Ajarakan están atacando Azuz.\r\nCázalos para que la aldea esté a salvo."
+    },
+    "chapter": null,
+    "sort": 17,
+    "objective": {
+      "kind": "hunt",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 4
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 777460864,
+            "count": 1
+          }
+        ]
+      },
+      "location": -1251081216
+    },
+    "rewards": {
+      "zenny": 6480,
+      "hunter_rank_points": 75,
+      "guild_points": 37,
+      "items": [
+        {
+          "item_id": 26,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 28,
+          "amount": 2,
+          "chance": 14
+        },
+        {
+          "item_id": 54,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 59,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 67,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 622,
           "amount": 1,
           "chance": 22
         }
@@ -15869,6 +17138,241 @@
     }
   },
   {
+    "game_id": 9340,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 7,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "影なるレベルチェック",
+      "en": "A Covert Check",
+      "fr": "Une vérification discrète",
+      "it": "Verifica sotto copertura",
+      "de": "Eine verdeckte Prüfung",
+      "es": "Una prueba encubierta",
+      "ru": "Тайная проверка",
+      "pl": "Tajna kontrola",
+      "pt-BR": "Verificação Secreta",
+      "ko": "암암리에 벌어진 레벨 측정",
+      "zh-Hant": "暗影裡的等級檢測",
+      "zh-Hans": "影之等级检测",
+      "ar": "فحص سري",
+      "th": "การตรวจสอบเร้นลับ",
+      "es-419": "Una prueba encubierta"
+    },
+    "descriptions": {
+      "ja": "セクレトの幼体、竜臥面様青銅盾に似た遺物が吊るされています。\r\n恐らくネルスキュラの仕業です。彼らの安全確保の為、ネルスキュ\r\nラの討伐を要請します。ですがこのネルスキュラ、様子が…。",
+      "en": "The creature that looks like a baby Seikret and the artifact\r\nthat resembles the Mega 17 have been tied up, probably\r\nby a Nerscylla. To ensure their safety, the guild authorizes\r\nyou to slay the Nerscylla—but it's acting a bit strangely...",
+      "fr": "La créature semblable à un bébé Seikret et l'artéfact qui\r\nressemble aux Méga 17 ont été pris au piège, sûrement par\r\nune Nerscylla. Afin de les protéger, la Guilde t'autorise à\r\néliminer la Nerscylla, mais elle se comporte bizarrement...",
+      "it": "La creatura che assomiglia a un cucciolo di Seikret e il\r\nmanufatto simile ai Mega 17 sono stati legati, forse\r\nda un Nerscylla. Per garantirne la sicurezza, la Gilda ti\r\nautorizza ad abbatterlo... ma agisce in modo strano...",
+      "de": "Die Kreatur, die einem Baby-Saikrii ähnelt, und das Artefakt,\r\ndas aussieht, als gehöre es den Mega 17 an, wurden gefesselt,\r\nvermutlich von einer Nerscylla. Zu ihrem Schutz hat die Gilde\r\ndas Erlegen der Nerscylla autorisiert – die sich sehr seltsam\r\nverhält...",
+      "es": "La criatura que parece un bebé de Seikret y el artefacto\r\nparecido a los Mega 17 han sido atrapados, probablemente\r\npor un Nerscylla. Para garantizar su seguridad, el gremio\r\nte autoriza a abatir al Nerscylla, aunque actúa de forma rara...",
+      "ru": "Существо, напоминающее птенца сейкрета, и артефакт, очень\r\nпохожий на «Мега-17», оплетены паутиной — вероятно, это\r\nсделала нерскилла. Чтобы их спасти, Гильдия даёт разрешение\r\nна уничтожение нерскиллы... Только будьте осторожны: эта\r\nнерскилла ведёт себя как-то странно...",
+      "pl": "Coś wyglądającego jak mały Seikret i artefakt podobny do Megi 17\r\nzostały związane. To pewnie sprawka Nerscylli. Aby zapewnić\r\nim bezpieczeństwo, Gildia zezwala na zgładzenie Nerscylli.\r\nAle uważaj, bo on jakoś dziwnie się zachowuje...",
+      "pt-BR": "A criatura parecida um Seikret bebê e o artefato semelhante\r\nao Mega 17 foram amarrados, provavelmente por uma Nerscylla.\r\nPara garantir a segurança de ambos, a Guilda autoriza você\r\na caçar Nerscylla. Mas cuidado, ela parece meio estranha...",
+      "ko": "아기 세크레트와 용와면상 청동 방패를 닮은 유물이\r\n매달려있어요. 아마 네르스큐라의 짓일 겁니다. 모두의\r\n안전을 확보하기 위해 네르스큐라 토벌을 요청합니다.\r\n하지만 이 네르스큐라, 상태가...",
+      "zh-Hant": "有一頭小鷺鷹龍和一件和米嘉臥龍青銅盾相似的遺物被吊起來了，\r\n應該是影蜘蛛做的。為了確保他們安全，請你討伐那頭影蜘蛛。\r\n不過那頭影蜘蛛看來有點怪怪的……",
+      "zh-Hans": "一头小鹭鹰龙，还有一个看起来很像龙卧秘葭青铜盾的历史遗物被\r\n吊了起来。恐怕是影蜘蛛干的好事。为了确保它们的安全，请前往\r\n讨伐影蜘蛛。不过这只影蜘蛛有点不对劲……",
+      "ar": "تم تقييد المخلوق الذي يشبه صغير (سيكريت)\r\nوالقطعة الأثرية التي تشبه (ميغا 17)،\r\nعلى الأرجح أن (نيرسكيلا) هو مَن قيدهما.\r\nلضمان سلامتهما، تمنحكَ الرابطة تفويضًا\r\nلذبح (نيرسكيلا)، لكن تبدو أن تصرفاته غريبة\r\nبعض الشيء...",
+      "th": "สิ่งมีชีวิตที่ดูคล้ายลูกเซย์เคร็ทและวัตถุโบราณที่ดูเหมือน\r\nเมกา 17 ถูกมัดไว้ น่าจะเป็นฝีมือของเนอร์ซิลลา เพื่อให้\r\nพวกมันปลอดภัย กิลด์จึงอนุญาตให้คุณสังหารเนอร์ซิลลา\r\nแต่ดูเหมือนมันมีท่าทางแปลกไปหน่อย...",
+      "es-419": "La criatura que parece un Seikret bebé y el artefacto que\r\nrecuerda al Mega 17 están atados, probablemente por un\r\nNerscylla. Para garantizar su seguridad, el gremio te\r\nautoriza a abatirlo... aunque se comporta extraño..."
+    },
+    "chapter": null,
+    "sort": 93,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 41
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -1363370496,
+            "count": 1
+          }
+        ]
+      },
+      "location": 1182228864
+    },
+    "rewards": {
+      "zenny": 20160,
+      "hunter_rank_points": 1080,
+      "guild_points": 324,
+      "items": [
+        {
+          "item_id": 158,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 490,
+          "amount": 3,
+          "chance": 18
+        },
+        {
+          "item_id": 621,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 625,
+          "amount": 1,
+          "chance": 25
+        },
+        {
+          "item_id": 654,
+          "amount": 1,
+          "chance": 7
+        },
+        {
+          "item_id": 738,
+          "amount": 1,
+          "chance": 10
+        },
+        {
+          "item_id": 739,
+          "amount": 1,
+          "chance": 10
+        }
+      ]
+    }
+  },
+  {
+    "game_id": 10021,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 6,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "空裂く翼",
+      "en": "Wings That Rend the Sky",
+      "fr": "Des ailes fendant le ciel",
+      "it": "Ali che fendono il cielo",
+      "de": "Der den Himmel spaltet",
+      "es": "Alas que rasgan el cielo",
+      "ru": "Крылья, что рассекают небо",
+      "pl": "Skrzydła rozdzierające niebo",
+      "pt-BR": "Asas Que Rasgam os Céus",
+      "ko": "하늘을 가르는 날개",
+      "zh-Hant": "裂空之翼",
+      "zh-Hans": "裂空之翼",
+      "ar": "أجنحة تشطر السماء",
+      "th": "ปีกที่ฝ่าท้องนภา",
+      "es-419": "Alas que rasgan el cielo"
+    },
+    "descriptions": {
+      "ja": "セルレギオスは獲物を奪われ、気が立っています。このままでは\r\n狙ったセクレトを追い、クナファ村に被害が及ぶかもしれません。\r\n村の安全確保のため、セルレギオスの討伐を要請します。",
+      "en": "That Seregios is not happy about its prey being taken away.\r\nIn time, it may attempt to track it down, putting everyone\r\nin Kunafa Village at risk. For the safety of the settlement,\r\nthe Guild authorizes you to slay that Seregios!",
+      "fr": "Ce Seregios n'est pas content qu'on lui ait volé sa proie.\r\nIl pourrait bien essayer de la retrouver, mettant tout le\r\nvillage de Kunafa en danger. Pour la sécurité du village,\r\nla Guilde t'autorise à éliminer le Seregios !",
+      "it": "Quel Seregios non è felice per la perdita della sua preda.\r\nCol tempo, potrebbe seguire le sue tracce, mettendo a\r\nrischio il villaggio di Kunafa. Per la sicurezza dell'\r\navamposto, la Gilda ti autorizza ad abbatterlo!",
+      "de": "Der Seregios ist nicht froh darüber, dass man ihm die Beute\r\nweggeschnappt hat. Vielleicht nimmt er die Witterung auf\r\nund bringt alle in Kunafa in Gefahr. Für die Sicherheit der\r\nSiedlung autorisiert die Gilde das Erlegen dieses Seregios!",
+      "es": "A ese Seregios no le hace gracia que le quiten a su presa.\r\nPuede que en el futuro intente seguirla, poniendo en peligro\r\na la gente de Kunafa. Por la seguridad del asentamiento,\r\n¡el gremio te autoriza a abatir al Seregios!",
+      "ru": "Этот серегиос не в восторге от того, что его лишили добычи.\r\nСо временем он может решить выследить её, и тогда вся\r\nдеревня Кунафа окажется под угрозой. Ради безопасности\r\nпоселения Гильдия даёт разрешение на уничтожение серегиоса!",
+      "pl": "Ten Seregios nie jest zadowolony z tego, że odebrano mu\r\nofiarę. Z czasem może spróbować ją wytropić, zagrażając\r\nwszystkim w Kunafie. Dla bezpieczeństwa osady Gildia\r\nupoważnia cię do zabicia tego Seregiosa!",
+      "pt-BR": "Aquele Seregios não está nada feliz em ter perdido sua presa.\r\nCom o tempo, ele pode tentar rastreá-la, colocando todos na\r\naldeia de Kunafa em risco. Para a segurança do povoado,\r\na Guilda autoriza você a abater aquele Seregios!",
+      "ko": "사냥감을 뺏긴 셀레기오스는 예민해진 상태입니다.\r\n이러다간 표적으로 삼은 세크레트를 쫓아 쿠나파 마을에\r\n피해를 줄 수도 있습니다. 마을의 안전을\r\n확보하기 위해 셀레기오스 토벌을 요청합니다.",
+      "zh-Hant": "千刃龍因獵物被搶奪而相當激昂。牠盯上了鷺鷹龍，這樣下去恐怕會\r\n為了捕捉鷺鷹龍而使庫納法村受到危害。為確保村莊安全，公會要求\r\n你討伐牠。",
+      "zh-Hans": "千刃龙因为猎物被夺走而非常生气。这样下去的话，\r\n它可能因为猎捕鹭鹰龙而对库纳法村造成危害。\r\n为了确保村庄的安全，公会特此委托你讨伐千刃龙。",
+      "ar": "ذلك الـ(سيرجيوس) غير سعيد بفقدان فريسته.\r\nومع مرور الوقت، قد يحاول تتبّعها، مما يعرض\r\nالجميع في قرية (كُنافة) للخطر. لضمان سلامة\r\nالمستوطنة، تمنحكَ الرابطة تفويضًا بذبح الـ(سيرجيوس)!",
+      "th": "เซเรกิออสตัวนั้นไม่พอใจที่ถูกแย่งเหยื่อไป ในไม่ช้า มันอาจ\r\nพยายามตามหาเหยื่อตัวนั้นอีกครั้ง ทำให้ทุกคนในหมู่บ้านคูนาฟา\r\nตกอยู่ในความเสี่ยง เพื่อความปลอดภัยของถิ่นฐานนี้ ทางกิลด์\r\nจึงอนุญาตให้คุณสังหารเซเรกิออสตัวนั้น!",
+      "es-419": "A ese Seregios no le hace gracia que le quiten a su presa.\r\nPuede que en el futuro intente seguirla, poniendo en peligro\r\na la gente de Kunafa. Por la seguridad del asentamiento,\r\n¡el gremio te autoriza a abatir a ese Seregios!"
+    },
+    "chapter": null,
+    "sort": 90,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 31
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 25,
+            "count": 1
+          }
+        ]
+      },
+      "location": -1226157568
+    },
+    "rewards": {
+      "zenny": 19800,
+      "hunter_rank_points": 1080,
+      "guild_points": 356,
+      "items": [
+        {
+          "item_id": 62,
+          "amount": 1,
+          "chance": 7
+        },
+        {
+          "item_id": 158,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 579,
+          "amount": 1,
+          "chance": 7
+        },
+        {
+          "item_id": 621,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 625,
+          "amount": 1,
+          "chance": 25
+        },
+        {
+          "item_id": 656,
+          "amount": 1,
+          "chance": 31
+        }
+      ]
+    }
+  },
+  {
     "game_id": 11209,
     "kind": "optional",
     "client_names": {
@@ -15944,6 +17448,121 @@
         ]
       },
       "location": -1226157568
+    },
+    "rewards": {
+      "zenny": 19800,
+      "hunter_rank_points": 1080,
+      "guild_points": 356,
+      "items": [
+        {
+          "item_id": 62,
+          "amount": 1,
+          "chance": 7
+        },
+        {
+          "item_id": 158,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 579,
+          "amount": 1,
+          "chance": 7
+        },
+        {
+          "item_id": 621,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 625,
+          "amount": 1,
+          "chance": 25
+        },
+        {
+          "item_id": 656,
+          "amount": 1,
+          "chance": 31
+        }
+      ]
+    }
+  },
+  {
+    "game_id": 12864,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "星の隊　エリック",
+      "en": "Erik (Astrum Unit)",
+      "fr": "Erik (unité Astrum)",
+      "it": "Erik (unità Astrum)",
+      "de": "Erik (Astrum-Einheit)",
+      "es": "Erik (unidad Astrum)",
+      "ru": "Эрик (отряд «Аструм»)",
+      "pl": "Erik (Jednostka Astrum)",
+      "pt-BR": "Erik (Unidade Astrum)",
+      "ko": "별 부대 에릭",
+      "zh-Hant": "星辰隊　艾力克",
+      "zh-Hans": "星之队　艾瑞克",
+      "ar": "إريك (وحدة أستروم)",
+      "th": "เอริค (หน่วยแอสตรัม)",
+      "es-419": "Erik (unidad Astrum)"
+    },
+    "level": 6,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "海と陸と森の共震",
+      "en": "Tremors on Land, Sea, and Forest",
+      "fr": "Même la forêt tremble",
+      "it": "Terrore del mare, terra e foresta",
+      "de": "Beben zu See, Land und Wald",
+      "es": "Temblores en tierra, mar y bosque",
+      "ru": "Дрожь морей, земель, лесов",
+      "pl": "Wstrząsy na lądzie, morzu i w lesie",
+      "pt-BR": "Tremores no Mar, Terra e Floresta",
+      "ko": "바다와 육지와 숲의 공진",
+      "zh-Hant": "海陸森的共震",
+      "zh-Hans": "海、陆与森林的共震",
+      "ar": "زلازل متزامنة تهز البحر والبر والغابة معًا",
+      "th": "แรงสะเทือนบนดิน ทะเล และป่า",
+      "es-419": "Temblores en tierra, mar y bosque"
+    },
+    "descriptions": {
+      "ja": "大海の王者が緋の森にいるだなんて！　状況から考えてここに生息\r\nしているわけではない模様。ラギアクルスを捕獲する者などこの世\r\nに何人もいないだろう。だけど君ならきっと。",
+      "en": "What is the Lord of the Seas doing in the waters of\r\nthe Scarlet Forest!? Given the circumstances, it doesn't\r\nappear to be native to the area. Capturing a Lagiacrus\r\nis no small feat, but there is no one more capable than\r\nyou, Hunter!",
+      "fr": "Que fait le seigneur des mers dans les eaux de la Forêt\r\nécarlate ?! Il ne semble pas être originaire de la région.\r\nCapturer un Lagiacrus ne sera pas une mince affaire,\r\nmais je sais que tu en es capable, Chasseur !",
+      "it": "Cosa ci fa il Signore dei mari nelle acque della Foresta\r\ncremisi? Date le circostanze, non sembra affatto una\r\ncreatura del posto. Catturare un Lagiacrus non è impresa da\r\npoco, ma chi meglio di te potrebbe, cacciatore!",
+      "de": "Was treibt der Herr der Meere im Karminwald?!\r\nEr scheint jedenfalls nicht in der Umgebung heimisch zu sein.\r\nEinen Lagiacrus zu fangen, ist nicht einfach, aber wenn es\r\njemand schaffen kann, dann ja wohl du!",
+      "es": "¡¿Qué hace el rey de los mares en las aguas del Bosque\r\nEscarlata?! Dadas las circunstancias, no parece que sea\r\nautóctono. Capturar un Lagiacrus es toda una hazaña,\r\n¡y no hay nadie más capaz que tú, cazador!",
+      "ru": "Что Владыка морей делает в водах Багряного леса?!\r\nСудя по всему, он тут не местный. Поймать лагиакруса —\r\nдело непростое, но если кто на это и способен,\r\nто только ты, охотник!",
+      "pl": "Co robi Pan Oceanów w wodach Szkarłatnego Lasu!? Biorąc pod\r\nuwagę okoliczności, nie sądzę, że stąd pochodzi. Złapanie\r\nLagiacrusa to nie lada wyczyn, ale nikt nie nadaje się do\r\ntego lepiej niż ty!",
+      "pt-BR": "O que o Senhor dos Mares está fazendo nas águas da Floresta\r\nEscarlate!? Dadas as circunstâncias, ele não parece ser\r\nnativo da região. Capturar um Lagiacrus não é pouca coisa,\r\nmas não há ninguém mais capaz do que você, Caçador!",
+      "ko": "대해의 왕자가 주홍빛 숲에 있다니! 상황을 보아하니\r\n여기에 서식하는 건 아닌 것 같아. 라기아크루스를\r\n포획할 수 있는 사람은 이 세상에서 손에 꼽을 거야.\r\n하지만 너는 할 수 있으리라 믿어.",
+      "zh-Hant": "大海王者竟然會在緋紅森林！從狀況來看，牠本來不是棲息在這裡。\r\n這世上應該沒有幾個人能捕獲海龍吧。不過你一定可以做到的。",
+      "zh-Hans": "海洋霸主居然会出现在绯红森林里！从情况来看，它本来并不栖息\r\n于此。能捕获海龙的人举世罕见，但我相信你一定能办到。",
+      "ar": "ماذا يفعل سيد البحار في مياه الغابة القرمزية؟\r\nبالنظر إلى الوضع الحالي، يبدو\r\nأنه ليس في بيئته الأصلية. اصطياد (لاغياكروس)\r\nليس بالأمر الهيّن، ولكن لا أحد\r\nأجدر منكَ أيها الصياد!",
+      "th": "ราชันย์แห่งท้องทะเลมาทำอะไรในน่านน้ำของป่าโลหิต\r\nกันเนี่ย! จากสถานการณ์นี้ มันดูไม่เหมือนสิ่งมีชีวิตที่อาศัย\r\nอยู่ในแถบนี้ การจับลาเกียครุสไม่ใช่งานง่าย แต่ก็ไม่มี\r\nใครมีความสามารถมากไปกว่าคุณอีกแล้ว ฮันเตอร์!",
+      "es-419": "¡¿Qué hace el señor de los mares en las aguas del Bosque\r\nEscarlata?! Dadas las circunstancias, no parece nativo\r\nde aquí. Capturar a un Lagiacrus es toda una hazaña, ¡y no\r\nhay nadie más capaz que tú, cazador!"
+    },
+    "chapter": null,
+    "sort": 88,
+    "objective": {
+      "kind": "capture",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 31
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -1083842944,
+            "count": 1
+          }
+        ]
+      },
+      "location": -859829056
     },
     "rewards": {
       "zenny": 19800,
@@ -16222,6 +17841,121 @@
     }
   },
   {
+    "game_id": 14231,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 5,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "淡紅の泡狐がたゆたうか",
+      "en": "The Entrancing Water Dancer",
+      "fr": "Danse aquatique",
+      "it": "Il danzatore acquatico",
+      "de": "Der bezaubernde Wassertänzer",
+      "es": "El bailarín de agua hipnótico",
+      "ru": "Завораживающий танец на воде",
+      "pl": "Urzekający wodny tancerz",
+      "pt-BR": "Encantador Dançarino da Água",
+      "ko": "흔들거리는 것은 담홍빛 포호인가",
+      "zh-Hant": "飄搖之物可是淡紅泡狐",
+      "zh-Hans": "飘摇之物可是淡红泡狐",
+      "ar": "راقص المياه الساحر",
+      "th": "นักร่ายรำแห่งสายน้ำที่ น่าหลงใหล",
+      "es-419": "Una danza cautivadora"
+    },
+    "descriptions": {
+      "ja": "モリバー達の釣り場にてタマミツネを確認しました。タマミツネは\r\nモリバーと食性を同じくしており現在問題が発生しつつあります。\r\n周辺住人の安全確保のため狩猟を要請します。",
+      "en": "A Mizutsune has been sighted nearby the Wudwuds' fishing\r\nhole. Unfortunately, it appears they share the same diet,\r\nresulting in a food shortage for the Wudwuds. A hunt has\r\nbeen authorized to ensure the safety of the locals.",
+      "fr": "Un Mizutsune a été vu près du coin de pêche des Wudwuds.\r\nLeur régime alimentaire similaire a malheureusement provoqué\r\nune pénurie de nourriture. Une chasse a été autorisée pour\r\nassurer la sécurité des habitants.",
+      "it": "È stato avvistato un Mizutsune vicino al punto di pesca dei\r\nWudwud. Purtroppo sembra che abbiano la stessa dieta, il che\r\nsignifica che ai Wudwud comincia a mancare il cibo.\r\nÈ stata autorizzata una caccia per garantire la sicurezza\r\ndella gente locale.",
+      "de": "In der Nähe der Angelstelle der Wudwuds wurde ein Mizutsune\r\ngesichtet. Leider scheint es ihre Ernährungsweise zu teilen,\r\nwas zu einer Nahrungsknappheit für die Wudwuds geführt hat.\r\nEine Jagd wurde autorisiert, um die Einwohner zu schützen.",
+      "es": "Se ha avistado un Mizutsune cerca del lugar de pesca\r\nde los Wudwuds. Por desgracia, parece que comparten dieta,\r\npor lo que la comida escasea para los Wudwuds. Se ha\r\nautorizado una cacería para defender a los habitantes locales.",
+      "ru": "Неподалёку от рыбного места вудвудов замечен мидзуцунэ.\r\nК несчастью, оказалось, что их рационы частично совпадают,\r\nиз-за чего вудвуды столкнулись с нехваткой пищи. Гильдия\r\nразрешает охоту на монстра для спасения лесных жителей.",
+      "pl": "W pobliżu łowiska Leśniaków zauważono Mizutsune.\r\nNiestety wygląda na to, że mają tę samą dietę, co skutkuje\r\nniedoborem pożywienia dla Leśniaków. Zezwolono na\r\npolowanie, aby zapewnić bezpieczeństwo mieszkańcom.",
+      "pt-BR": "Um Mizutsune foi visto perto do local de pesca dos Wudwuds.\r\nParece que eles infelizmente compartilham da mesma fonte\r\nde alimento, o que resultou em escassez para os Wudwuds.\r\nUma caçada foi autorizada para garantir a segurança dos\r\nhabitantes locais.",
+      "ko": "모리바들의 낚시터에서 타마미츠네를 확인했습니다.\r\n타마미츠네와 모리바는 식성이 똑같아서\r\n계속 문제가 발생하고 있는데요. 주변 주민의\r\n안전을 확보하기 위해 사냥을 요청합니다.",
+      "zh-Hant": "莫利巴的釣場有泡狐龍出沒。牠的飲食習性與莫利巴相同，\r\n逐漸令莫利巴的食糧出現問題。請你狩獵牠，以保障周邊\r\n居民的安全。",
+      "zh-Hans": "森狸人的钓场中发现了泡狐龙的踪迹。\r\n问题在于，它与森狸人拥有相似的饮食习性。\r\n为保障周边居民的安全，公会委托你狩猎泡狐龙。",
+      "ar": "تم رصد (ميزوتسوني) بالقرب من بركة صيد الـ(وودوود).\r\nللأسف، يبدو أن لديهما النظام الغذائي نفسه\r\nمما تسبب في نقص الغذاء لدى الـ(وودوود).\r\nلذلك، تم التصريح بالصيد لضمان سلامة السكان المحليين.",
+      "th": "พบเห็นมิซึสึเนะอยู่แถวบ่อตกปลาของวุดวุด โชคร้ายที่พวกมัน\r\nดูเหมือนจะแย่งอาหารชนิดเดียวกัน จึงทำให้วุดวุดประสบปัญหา\r\nภาวะอาหารขาดแคลน ทางกิลด์จึงอนุญาตให้คุณออกล่าเพื่อ\r\nความปลอดภัยของสิ่งมีชีวิตในท้องถิ่น",
+      "es-419": "Se avistó un Mizutsune cerca del estanque de los\r\nWudwuds. Por desgracia, parece que comen lo mismo,\r\nasí que los Wudwuds no tienen mucho para comer.\r\nSe autorizó una caza para garantizar la seguridad\r\nde los lugareños."
+    },
+    "chapter": null,
+    "sort": 81,
+    "objective": {
+      "kind": "hunt",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 21
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 32634,
+            "count": 1
+          }
+        ]
+      },
+      "location": -859829056
+    },
+    "rewards": {
+      "zenny": 19080,
+      "hunter_rank_points": 935,
+      "guild_points": 280,
+      "items": [
+        {
+          "item_id": 56,
+          "amount": 1,
+          "chance": 10
+        },
+        {
+          "item_id": 157,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 589,
+          "amount": 1,
+          "chance": 10
+        },
+        {
+          "item_id": 620,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 624,
+          "amount": 2,
+          "chance": 20
+        },
+        {
+          "item_id": 655,
+          "amount": 1,
+          "chance": 30
+        }
+      ]
+    }
+  },
+  {
     "game_id": 14616,
     "kind": "optional",
     "client_names": {
@@ -16337,6 +18071,121 @@
           "item_id": 739,
           "amount": 1,
           "chance": 10
+        }
+      ]
+    }
+  },
+  {
+    "game_id": 14710,
+    "kind": "optional",
+    "client_names": {
+      "ja": "豪鬼",
+      "en": "Akuma",
+      "fr": "Akuma",
+      "it": "Akuma",
+      "de": "Akuma",
+      "es": "Akuma",
+      "ru": "Akuma",
+      "pl": "Akuma",
+      "pt-BR": "Akuma",
+      "ko": "고우키",
+      "zh-Hant": "豪鬼",
+      "zh-Hans": "豪鬼",
+      "ar": "Akuma",
+      "th": "อาคุมะ",
+      "es-419": "Akuma"
+    },
+    "level": 5,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 9,
+    "titles": {
+      "ja": "覚悟の証明、強者の証",
+      "en": "Demonic Strength",
+      "fr": "Force démoniaque",
+      "it": "Forza demoniaca",
+      "de": "Dämonenkraft",
+      "es": "Fuerza demoníaca",
+      "ru": "Демоническая сила",
+      "pl": "Demoniczna siła",
+      "pt-BR": "Força Demoníaca",
+      "ko": "각오의 증명, 강자의 증표",
+      "zh-Hant": "覺悟的證明，強者之證",
+      "zh-Hans": "觉悟的证明，强者之证",
+      "ar": "القوة الشيطانية",
+      "th": "ความแข็งแกร่งระดับ ปีศาจ",
+      "es-419": "Fuerza demoníaca"
+    },
+    "descriptions": {
+      "ja": "力なき者に、我が拳を収めさせることあたわず。言わずもがな\r\n己が意地、己が生を貫き通すは、すなわち他の生を奪うも同義！\r\nうぬにその覚悟あらば、死闘をもってしかと我に示してみせよ！",
+      "en": "Only the truly worthy may seek the power of my fists.\r\nIf you wish to carve your path in life, you must take\r\nthe lives of others! Show me your resolution, and duel\r\nto the death against those who would block your path!",
+      "fr": "Peu sont ceux qui peuvent aspirer au pouvoir de mes poings.\r\nSi tu veux tailler ton propre chemin, il te faut ôter des vies !\r\nProuve-moi ta détermination et combats jusqu'à la mort\r\nceux qui se dressent devant toi !",
+      "it": "Solo chi è degno può aspirare alla forza dei miei pugni. Se\r\nvuoi trovare la tua strada nella vita, devi prima prenderti\r\nquella degli altri! Dimostrami la tua determinazione e\r\ncombatti all'ultimo sangue contro chi ti ostacola!",
+      "de": "Nur die Starken dürfen die Kraft meiner Fäuste ersuchen.\r\nWillst du deinen Pfad im Leben bahnen, musst du Auge in\r\nAuge mit dem Tod treten! Zeig mir deine Entschlossenheit\r\nund kämpfe gegen jene, die deinen Weg versperren!",
+      "es": "Solo los verdaderamente dignos podrán buscar el poder de mis\r\npuños. Si deseas abrirte camino en la vida, ¡debes arrebatarle\r\nla vida a otros! ¡Muéstrame tu determinación y lucha a muerte\r\ncontra aquellos que se interpongan en tu camino!",
+      "ru": "Лишь достойнейшие могут испытать силу моих кулаков.\r\nЕсли желаешь проложить собственный путь в жизни,\r\nтебе придётся отнимать жизни у других! Покажи мне\r\nсвою решимость и сражайся насмерть со всяким,\r\nкто встанет у тебя на пути!",
+      "pl": "Tylko ktoś naprawdę godny może poszukiwać mocy\r\nmoich pięści. Pragnąc wytyczyć sobie własną drogę\r\nprzez życie, musisz odbierać życie innym!\r\nPokaż mi swą determinację i stań do pojedynku\r\nna śmierć i życie z tymi, którzy stoją ci na drodze!",
+      "pt-BR": "Somente os dignos de verdade podem buscar o poder\r\ndos meus punhos. Se você deseja trilhar seu caminho\r\nna vida, você deve tirar a vida dos outros! Mostre-me\r\nsua determinação e duele até a morte contra aqueles\r\nque entram em seu caminho!",
+      "ko": "무력한 자는 내 주먹을 거두게 할 수 없다.\r\n말할 필요도 없지만 자신의 의지와 삶을 관철한다는 것은\r\n다른 생명을 빼앗는다는 의미이기도 하느니라.\r\n네놈에게 그런 각오가 있다면 사투로써 내게 증명해 보이거라!",
+      "zh-Hant": "無力之者不值吾收起拳頭。貫徹己身生存之道，向來便與\r\n剝奪他者性命無異！自不待言。若汝已有覺悟，便以死鬥\r\n來向吾展示決心吧！",
+      "zh-Hans": "弱者不值得我收起双拳。于我而言，贯彻自身的\r\n意志，追寻自己的“生”之道，即意味着夺取他人\r\n的生命！若你也有同等的觉悟，去以死斗来向我\r\n明志吧！",
+      "ar": "لا يسعى لقوة قبضتيّ إلا مَن يستحقها!\r\nإن أردتَ أن تشق طريقكَ في هذه الحياة،\r\nفعليكَ أن تسلب حياة الآخرين! أرِني قوة عزيمتكَ،\r\nوقاتل حتى الموت كل مَن يعترض طريقكَ!",
+      "th": "มีเพียงผู้ที่คู่ควรอย่างแท้จริงเท่านั้นที่จะไขว่คว้าพลังแห่งกำปั้น\r\nของข้าได้ หากเจ้าปรารถนาจะสร้างเส้นทางชีวิตของตนเอง\r\nเจ้าก็ต้องพรากชีวิตของผู้อื่น! แสดงเจตจำนงให้ข้าเห็น และ\r\nประลองชี้เป็นชี้ตายกับผู้ที่กล้ามาขวางทางเจ้า!",
+      "es-419": "Solo los dignos podrán ir tras el poder de mis puños.\r\nSi deseas abrirte camino en la vida, ¡arrebátale la vida\r\na otros! ¡Muéstrame tu determinación y lucha a muerte\r\ncontra aquellos que se interpongan en tu camino!"
+    },
+    "chapter": null,
+    "sort": 87,
+    "objective": {
+      "kind": "arena",
+      "requirements": {
+        "max_players": 1,
+        "hunter_rank": 21
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 777460864,
+            "count": 1
+          }
+        ]
+      },
+      "location": 1181994624
+    },
+    "rewards": {
+      "zenny": 16920,
+      "hunter_rank_points": 880,
+      "guild_points": 291,
+      "items": [
+        {
+          "item_id": 126,
+          "amount": 3,
+          "chance": 21
+        },
+        {
+          "item_id": 176,
+          "amount": 1,
+          "chance": 28
+        },
+        {
+          "item_id": 227,
+          "amount": 1,
+          "chance": 12
+        },
+        {
+          "item_id": 624,
+          "amount": 1,
+          "chance": 22
+        },
+        {
+          "item_id": 781,
+          "amount": 1,
+          "chance": 3
+        },
+        {
+          "item_id": 807,
+          "amount": 1,
+          "chance": 14
         }
       ]
     }
@@ -16567,6 +18416,236 @@
           "item_id": 822,
           "amount": 1,
           "chance": 17
+        }
+      ]
+    }
+  },
+  {
+    "game_id": 21874,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "星の隊　オリヴィア",
+      "en": "Olivia (Astrum Unit)",
+      "fr": "Olivia (unité Astrum)",
+      "it": "Olivia (unità Astrum)",
+      "de": "Olivia (Astrum-Einheit)",
+      "es": "Olivia (unidad Astrum)",
+      "ru": "Оливия (отряд «Аструм»)",
+      "pl": "Olivia (Jednostka Astrum)",
+      "pt-BR": "Olivia (Unidade Astrum)",
+      "ko": "별 부대 올리비아",
+      "zh-Hant": "星辰隊　奧莉維亞",
+      "zh-Hans": "星之队　奥利维娅",
+      "ar": "أوليفيا (وحدة أستروم)",
+      "th": "โอลิเวีย (หน่วยแอสตรัม)",
+      "es-419": "Olivia (unidad Astrum)"
+    },
+    "level": 8,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "萌芽",
+      "en": "Germination",
+      "fr": "Germination",
+      "it": "Germinazione",
+      "de": "Aufkeimen",
+      "es": "Germinación",
+      "ru": "Новые всходы",
+      "pl": "Odrodzenie",
+      "pt-BR": "Germinação",
+      "ko": "맹아",
+      "zh-Hant": "萌芽",
+      "zh-Hans": "萌芽",
+      "ar": "الإنبات",
+      "th": "แรกเริ่มบทใหม่",
+      "es-419": "Germinación"
+    },
+    "descriptions": {
+      "ja": "討伐したはずのゾ・シアが再び姿を現した。その原因や龍灯との\r\n関連を含め不明点は限りないが、まずは事態への対処が急がれる。\r\nこの危難に際しては再び鳥の隊が適任と判断し、これを託したい。",
+      "en": "Zoh Shia has somehow reared its head once more. While\r\nit's unclear how this happened, or how the Dragontorch is\r\ninvolved, the situation must be resolved with utmost haste.\r\nI hope I can once again entrust this matter to the Avis Unit.",
+      "fr": "Le Zoh Shia est de retour. Bien qu'on ignore comment cela\r\na pu arriver, ou quel rôle la Torche draconique a pu jouer,\r\nle problème doit être réglé au plus vite. J'espère pouvoir\r\nà nouveau compter sur l'unité Avis.",
+      "it": "Pare che sia emerso ancora una volta lo Zoh Shia.\r\nSebbene non sia chiaro come sia possibile, o se sia\r\ncoinvolta la Fiaccola, bisogna risolvere al più presto la\r\nsituazione. Conto di fare affidamento sull'unità Avis.",
+      "de": "Der Zoh Shia ist erneut in Erscheinung getreten. Es ist unklar,\r\nwie das geschehen konnte und was das Ganze mit der Drachen-\r\nfackel zu tun hat, aber allerhöchste Eile ist geboten. Ich hoffe,\r\ndie Avis-Einheit nimmt sich der Sache an.",
+      "es": "El Zoh Shia ha vuelto a levantar la cabeza de nuevo. Aunque\r\nno está claro cómo ha ocurrido, o qué papel juega la Tea\r\nDracónida, hay que solventar esta situación cuanto antes.\r\nEspero poder confiarle este asunto a la unidad Avis.",
+      "ru": "Зо Шиа вновь вернулся к жизни. Никто не знает, как это\r\nпроизошло и имеет ли к этому отношение Драконий светоч,\r\nно нужно действовать, и как можно быстрее. Надеюсь,\r\nя могу вновь рассчитывать на отряд «Авис».",
+      "pl": "Zoh Shia w jakiś sposób ponownie pojawia się. Chociaż nie\r\njest jasne, jak do tego doszło ani czy dotyczy to Smoczego\r\nOgnia, sytuację należy rozwiązać jak najszybciej. Liczę, że\r\nmogę ponownie powierzyć tę sprawę Jednostce Avis.",
+      "pt-BR": "De alguma forma, Zoh Shia ressurgiu. Apesar de não sabermos\r\ncomo isso aconteceu, ou qual o papel da Tocha Dracônica\r\nnisso, a situação deve ser resolvida com urgência. Espero\r\npoder confiar esse serviço à Unidade Avis mais uma vez.",
+      "ko": "토벌했을 터인 조 시아가 모습을 다시 드러냈다. 그 원인이나 용등과의\r\n관련성 등 명확하지 않은 점이 많지만, 우선은 사태를\r\n수습하는 것이 급선무다. 이번에도 역시 새 부대가\r\n적임자라고 판단하여 임무를 의뢰하고자 한다.",
+      "zh-Hant": "理應已討伐的白熾龍再次現身。雖然我們對其原因及是否與龍燈相關\r\n仍有眾多不明之處，但還是必須馬上應對事態。面臨此一危機，我\r\n認為飛鳥隊最為適任，並決定將此重責交付於你。",
+      "zh-Hans": "已被讨伐的白炽龙再度现身，其复活的原因以及与龙灯之间的联系\r\n仍旧扑朔迷离。然而，目前的当务之急是迅速制定应对措施。在这\r\n危急时刻，我相信鸟之队能够妥善解决这一危机。",
+      "ar": "ظهر (زو شيا) مرة أخرى بطريقة ما. وعلى الرغم من غموض\r\nكيفية حدوث ذلك أو العلاقة بينه وبين شعلة التنين\r\nإلا أنه يجب حل هذا الموقف على وجه السرعة.\r\nآمل أن أتمكن من تكليف وحدة (أفيس) بهذه المَهمة مجددًا.",
+      "th": "โซห์ ชิอาได้ปรากฏตัวอีกครั้งโดยไม่ทราบสาเหตุ แม้ว่ายังไม่\r\nชัดเจนว่าเรื่องนี้เกิดขึ้นได้ยังไง หรือขุมพลังมังกรมีส่วนเกี่ยวข้อง\r\nตรงไหน แต่สถานการณ์นี้ก็ต้องได้รับการแก้ไขอย่างเร่งด่วน\r\nฉันหวังว่าจะสามารถมอบหมายภารกิจนี้ให้หน่วยเอวิสจัดการอีกครั้ง",
+      "es-419": "Zoh Shia reapareció. Si bien no se sabe cómo, ni qué tiene\r\nque ver la Antorcha del Dragón, hay que resolver el asunto\r\ncuanto antes. Espero que la unidad Avis pueda encargarse\r\nuna vez más."
+    },
+    "chapter": null,
+    "sort": 82,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 50
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -2003468672,
+            "count": 1
+          }
+        ]
+      },
+      "location": 905584064
+    },
+    "rewards": {
+      "zenny": 22680,
+      "hunter_rank_points": 2100,
+      "guild_points": 630,
+      "items": [
+        {
+          "item_id": 158,
+          "amount": 1,
+          "chance": 23
+        },
+        {
+          "item_id": 479,
+          "amount": 1,
+          "chance": 23
+        },
+        {
+          "item_id": 608,
+          "amount": 3,
+          "chance": 3
+        },
+        {
+          "item_id": 621,
+          "amount": 1,
+          "chance": 23
+        },
+        {
+          "item_id": 625,
+          "amount": 1,
+          "chance": 19
+        },
+        {
+          "item_id": 654,
+          "amount": 1,
+          "chance": 9
+        }
+      ]
+    }
+  },
+  {
+    "game_id": 22363,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "ファビウス",
+      "en": "Fabius",
+      "fr": "Fabius",
+      "it": "Fabius",
+      "de": "Fabius",
+      "es": "Fabius",
+      "ru": "Фабиус",
+      "pl": "Fabius",
+      "pt-BR": "Fabius",
+      "ko": "파비우스",
+      "zh-Hant": "法比烏斯",
+      "zh-Hans": "法比乌斯",
+      "ar": "فابيوس",
+      "th": "ฟาเบียส",
+      "es-419": "Fabius"
+    },
+    "level": 9,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 5,
+    "titles": {
+      "ja": "亡霊は明日の戦禍を顧みぬ",
+      "en": "Ghosts Pay No Heed to Tomorrow",
+      "fr": "Pas d'avenir pour les fantômes",
+      "it": "I fantasmi non pensano al domani",
+      "de": "Geister kennen kein Morgen",
+      "es": "Huida fantasmal",
+      "ru": "Призракам нет дела до будущего",
+      "pl": "Duchy nie zważają na jutro",
+      "pt-BR": "Fantasmas Não Pensam no Amanhã",
+      "ko": "망령은 전쟁을 아랑곳하지 않는다",
+      "zh-Hant": "亡靈不問明日戰火",
+      "zh-Hans": "亡魂不眷未来之灾",
+      "ar": "الأشباح لا تكترث بالغد",
+      "th": "ภูตไม่ใยดีต่อวันพรุ่งนี้",
+      "es-419": "Los fantasmas no ven al mañana"
+    },
+    "descriptions": {
+      "ja": "古龍種に分類される巨戟龍ゴグマジオスの出現が確認された。\r\n生態系の守護者たる全ハンターに告ぐ。ギルドの全勢力を\r\nもってして、ここにゴグマジオスの討伐を宣言する。",
+      "en": "Gogmazios, an elder dragon, has been discovered in\r\nthe Forbidden Lands. It falls to all hunters to utilize the\r\nGuild's every resource, slay this threat, and protect the\r\necosystem at all costs.",
+      "fr": "Le Gogmazios, un dragon ancien, a été découvert\r\ndans les Terres interdites. Les Chasseurs doivent utiliser\r\ntoutes les ressources de la Guilde pour éliminer\r\ncette menace et protéger l'écosystème à tout prix.",
+      "it": "Il Gogmazios, un drago anziano, è stato scoperto nelle Terre\r\nproibite. Spetta ai cacciatori sfruttare ogni risorsa della\r\nGilda, abbattere questa minaccia e proteggere l'ecosistema\r\na tutti i costi.",
+      "de": "Ein Drachenältester, ein Gogmazios, wurde im Verbotenen\r\nLand gesichtet. Es liegt an allen Jägern, mit den Mitteln\r\nder Gilde diese Gefahr zu bezwingen und das Ökosystem\r\num jeden Preis zu schützen.",
+      "es": "Han descubierto a Gogmazios, un dragón anciano,\r\nen las Tierras Prohibidas. Todos los cazadores deberán usar\r\nlos recursos del gremio para acabar con esta amenaza\r\ny proteger el ecosistema.",
+      "ru": "В Запретной земле обнаружен древний дракон гогмазиос.\r\nОхотники могут использовать все доступные ресурсы\r\nГильдии, чтобы устранить эту угрозу. Необходимо сделать\r\nвсё возможное, чтобы защитить экосистему.",
+      "pl": "W Zakazanych Ziemiach odkryto Gogmaziosa, Starszego Smoka.\r\nKażdy łowca jest zobowiązany do wykorzystania wszystkich\r\nzasobów Gildii, zgładzenia tego zagrożenia i ochrony\r\nekosystemu za wszelką cenę.",
+      "pt-BR": "Gogmazios, um dragão ancião, foi descoberto nas Terras\r\nProibidas. Cabe a todos os caçadores usarem todos os\r\nrecursos da Guilda, abater essa ameaça e proteger\r\no ecossistema a qualquer custo.",
+      "ko": "고룡종으로 분류되는 거극룡 고그마지오스 출현을 확인했다.\r\n생태계의 수호자인 모든 헌터에게 고한다.\r\n길드의 모든 세력을 동원하여 고그마지오스를\r\n토벌할 것을 선언한다.",
+      "zh-Hant": "已確認到分類為古龍種的巨戟龍巨戟龍出現了。所有守護生態系的獵人，\r\n公會在此宣告，總動員討伐巨戟龍。",
+      "zh-Hans": "出现了被分类为古龙种的巨戟龍巨戟龙。\r\n守护生态系统的所有猎人，公会在此宣告，总动员讨伐巨戟龙。",
+      "ar": "تم رصد (غوغمازيوس)، تنين قدبم، في الأراضي المحظورة.\r\nتقع على عاتق جميع الصيادين مسؤولية استخدام\r\nكل موارد الرابطة، لدحض هذا التهديد\r\nوحماية النظام البيئي بأي ثمن.",
+      "th": "มีการค้นพบก็อกมาซิออส มังกรเอลเดอร์ในแดนต้องห้าม\r\nเป็นหน้าที่ของฮันเตอร์ทุกคนที่จะใช้ทุกทรัพยากรของกิลด์\r\nเพื่อสังหารภัยคุกคามนี้และปกป้องระบบนิเวศให้ได้",
+      "es-419": "Gogmazios, un dragón anciano, fue descubierto\r\nen las Tierras Prohibidas. Depende de todos\r\nlos cazadores utilizar cada recurso del gremio,\r\neliminar esta amenaza y proteger el ecosistema a toda costa."
+    },
+    "chapter": null,
+    "sort": 98,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 100
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 13052,
+            "count": 1
+          }
+        ]
+      },
+      "location": 13836
+    },
+    "rewards": {
+      "zenny": 39600,
+      "hunter_rank_points": 2550,
+      "guild_points": 855,
+      "items": [
+        {
+          "item_id": 479,
+          "amount": 3,
+          "chance": 24
+        },
+        {
+          "item_id": 654,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 756,
+          "amount": 3,
+          "chance": 10
+        },
+        {
+          "item_id": 822,
+          "amount": 3,
+          "chance": 5
+        },
+        {
+          "item_id": 822,
+          "amount": 2,
+          "chance": 18
+        },
+        {
+          "item_id": 822,
+          "amount": 1,
+          "chance": 26
         }
       ]
     }
@@ -17260,6 +19339,116 @@
           "item_id": 655,
           "amount": 1,
           "chance": 30
+        }
+      ]
+    }
+  },
+  {
+    "game_id": 29336,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "オメガとアルファ",
+      "en": "Omega and Alpha",
+      "fr": "Oméga et Alpha",
+      "it": "Omega e Alpha",
+      "de": "Omega und Alpha",
+      "es": "Omega y Alfa",
+      "ru": "Омега и Альфа",
+      "pl": "Omega i Alpha",
+      "pt-BR": "Omega e Alpha",
+      "ko": "오메가와 알파",
+      "zh-Hant": "歐米茄與阿爾法",
+      "zh-Hans": "欧米茄与阿尔法",
+      "ar": "أوميغا وألفا",
+      "th": "โอเมกาและอัลฟา",
+      "es-419": "Omega y Alpha"
+    },
+    "level": 8,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "星惑いの侵攻者",
+      "en": "Invader from the Stars",
+      "fr": "La menace venue des étoiles",
+      "it": "Invasore dalle stelle",
+      "de": "Galaktischer Eindringling",
+      "es": "Invasor de las estrellas",
+      "ru": "Звёздный захватчик",
+      "pl": "Najeźdźca z gwiazd",
+      "pt-BR": "Invasor das Estrelas",
+      "ko": "별을 떠도는 침략자",
+      "zh-Hant": "來自行星的侵略者",
+      "zh-Hans": "来自行星的侵略者",
+      "ar": "الغازي القادم من الفضاء",
+      "th": "ผู้รุกรานจากดวงดาว",
+      "es-419": "Invasor de las estrellas"
+    },
+    "descriptions": {
+      "ja": "「ガガ……なるほど。アナタもまた、『英雄』の類ですか。\r\nならば勝てない戦闘ではないかと。見せてやりなさい……\r\nアナタがたが持つ強さを！」「クエクエッ！」",
+      "en": "\"*blip* An act of selfless courage... Are you a hero, then?\r\nIf so, this battle is not unwinnable. Now, go—let them see\r\nthe strength with which they dare trifle.\" \"Kweh kweh!\"",
+      "fr": "\"Bip... Un acte de bravoure altruiste... Seriez-vous aussi\r\nun héros dans votre monde ?\". Dans ce cas, vous devriez\r\nêtre capable de gagner ce combat. Allez, il est temps de lui\r\nmontrer de quel bois vous vous chauffez.\" \"Kwé kwé !\"",
+      "it": "\"*blip* Un atto di coraggio disinteressato... Allora sei \r\nun eroe? In tal caso, la vittoria non è da escludersi.\r\nOra, va' e mostra con che forze sta interferendo.\"\r\n\"Kweh kweh!\"",
+      "de": "„<biep> Ein Akt selbstlosen Mutes. Schlussfolgerung >> Dann bist\r\ndu ein Held? Wenn ja, kann der Kampf gewonnen werden.\r\nJetzt geh und zeig ihm, mit wem es sich anlegt.“ „Kweh, kweh!“",
+      "es": "\"[Bip]Un acto de valor desinteresado... ¿eres un héroe?\r\nSi es así, es posible ganar este combate. ¡Ve y demuestra\r\na qué tipo de fuerza se enfrentan!\"\r\n\"¡Kue, kue!\".",
+      "ru": "— *бип* Какая беззаветная храбрость… Значит, ты и есть\r\n«герой»? Тогда шансы на победу не равны нулю. Вперёд!\r\nПокажи свою истинную силу!\r\n— Кве-кве!",
+      "pl": "„*blip* Akt bezinteresownej odwagi... Zatem jesteś\r\nbohaterem? Jeśli tak, tę walkę można wygrać. A teraz\r\nidź – niech zobaczą siłę, z którą ośmielają się igrać”.\r\n„Kweh, kweh!”.",
+      "pt-BR": "*bipe* Um ato de coragem altruísta...\r\nVocê é um herói?\r\nSendo assim, esta batalha não será impossível.\r\nAgora, vá. Mostre a força com a qual ousam brincar.\r\n\"Qué, qué!\"",
+      "ko": "'치직...... 그렇군요. 당신도 '영웅'과 같은\r\n존재입니까. 그렇다면 이기지 못할 전투는 아니지요.\r\n당신들의 힘을...... 보여 주세요!'\r\n'꾸에꾸엑!'",
+      "zh-Hant": "「嗒嗒……原來如此。你也是『英雄』啊。那麼這場戰鬥並非毫無\r\n勝算。讓它見識……你們的力量吧！」「咕耶咕耶！」",
+      "zh-Hans": "“沙沙……原来如此。你也是一名‘英雄’吗。\r\n让它见识一下……你们的力量吧……”\r\n“咕哎咕哎！”",
+      "ar": "\"*بليب* عملٌ ينمّ عن شجاعةٍ خالصة... هل أنت بطلٌ إذًا؟\r\nإن كان الأمر كذلك، فهذه المعركة ليست خاسرة. هيا، انطلق—\r\nودعهم يرَون القوة التي تجرّأوا على تحديها.\" \"كويه كويه!\"",
+      "th": "\"*บลิ๊ป* การกระทำที่เปี่ยมด้วยความกล้าหาญและไร้ซึ่ง\r\nความเห็นแก่ตัว... คุณคือวีรบุรุษงั้นหรือ หากเป็นเช่นนั้น\r\nศึกครั้งนี้ย่อมไม่เกินกำลังจะเอาชนะได้ เอาล่ะ ไปเถิด\r\nให้พวกเขาได้เห็นพลังที่พวกเขาบังอาจดูแคลน\" \"แกว้ก แกว้ก!\"",
+      "es-419": "\"(Blip) Un acto de valor desinteresado... ¿Eres un héroe?\r\nSi es así, esta batalla se puede ganar. Ahora, vete, que\r\nvean la fuerza con la que se atreven a jugar.\" \"¡Kue kue!\""
+    },
+    "chapter": null,
+    "sort": 95,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 41
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 21849,
+            "count": 1
+          }
+        ]
+      },
+      "location": 544388992
+    },
+    "rewards": {
+      "zenny": 30240,
+      "hunter_rank_points": 2100,
+      "guild_points": 693,
+      "items": [
+        {
+          "item_id": 158,
+          "amount": 2,
+          "chance": 23
+        },
+        {
+          "item_id": 621,
+          "amount": 2,
+          "chance": 23
+        },
+        {
+          "item_id": 625,
+          "amount": 3,
+          "chance": 21
+        },
+        {
+          "item_id": 654,
+          "amount": 1,
+          "chance": 13
+        },
+        {
+          "item_id": 668,
+          "amount": 1,
+          "chance": 20
         }
       ]
     }
@@ -18092,6 +20281,116 @@
     }
   },
   {
+    "game_id": 226780816,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 6,
+    "icon": "none",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "断崖断絶を往くは凍土の主",
+      "en": "Frozen Lord on the Precipice",
+      "fr": "Un seigneur gelé au bord du gouffre",
+      "it": "Signore ghiacciato del precipizio",
+      "de": "Frostherrscher des Felshangs",
+      "es": "El amo gélido del precipicio",
+      "ru": "Ледяной владыка над пропастью",
+      "pl": "Mroźny Władca nad czeluścią",
+      "pt-BR": "Lorde Gélido do Precipício",
+      "ko": "깎아지른 절벽을 나아가는 동토의 주인",
+      "zh-Hant": "縱橫斷崖的凍土之主",
+      "zh-Hans": "纵横断崖的冻土之主",
+      "ar": "سيدٌ متجمدٌ على الهاوية",
+      "th": "ราชันย์น้ำแข็งบน ขอบผา",
+      "es-419": "El amo gélido del precipicio"
+    },
+    "descriptions": {
+      "ja": "ジン・ダハド活性化の影響で、油涌き谷にて錬竜脈の凍結が確認さ\r\nれました。ナタからの報告により、被害が広がる前に発見できたの\r\nは不幸中の幸いです。各地へ影響が広がる前に討伐を要請します。",
+      "en": "Jin Dahaad activity has been confirmed as the cause of the\r\nfrozen Wyrmway in Oilwell Basin. According to Nata's report,\r\nwe're lucky to have discovered this before the damage spread\r\nfurther. Slay it before it starts affecting other areas.",
+      "fr": "C'est le Jin Dahaad qui a provoqué le gel de la voie de wyrm\r\ndu Bassin pétrolier. D'après le rapport de Nata, nous avons\r\nde la chance de l'avoir découvert avant qu'il n'y ait plus de\r\ndégâts. Il faut l'éliminer avant qu'il n'affecte d'autres zones.",
+      "it": "È giunta conferma: l'attività del Jin Dahaad è stata la\r\ncausa del Percorso wyvern congelato al Bacino petrolifero.\r\nStando al rapporto di Nata, siamo stati fortunati a\r\nscoprirlo prima che il danno si propagasse. Abbattilo\r\nprima che possa colpire altre zone.",
+      "de": "Jin-Dahaad-Aktivität wurde als Ursache für den eingefrorenen\r\nWyrmweg im Ölquellbecken bestätigt. Laut Natas Bericht\r\nhatten wir Glück, dass wir darauf gestoßen sind, bevor\r\nsich der Schaden ausbreiten konnte. Erlege ihn, bevor\r\nsich sein Einfluss auf andere Gegenden ausbreitet.",
+      "es": "Se ha confirmado que las acciones del Jin Dahaad son la causa\r\nde la wyrmteria congelada de la Cuenca Oleosa. Según el informe\r\nde Nata, hemos tenido suerte al descubrirlo antes de que los daños\r\nfueran a más. Abátelo antes de que afecte a otras zonas.",
+      "ru": "Теперь мы знаем, что это из-за джина дахаада замёрз Драконий\r\nпроток в Низине. Если бы не бдительность Наты, последствия\r\nмогли бы быть намного хуже. Необходимо уничтожить монстра,\r\nпока не пострадала более обширная территория.",
+      "pl": "Potwierdzono, że aktywność Jin Dahaada jest powodem\r\nzamarzniętej Smoczej Drogi w Kotlinie Oleju. Według doniesień\r\nNaty, mamy szczęście, że to odkryliśmy, zanim szkody zrobiły\r\nsię większe. Zgładź potwora, zanim wpłynie na inne obszary.",
+      "pt-BR": "Confirmamos que o congelamento da Serpassagem na Bacia\r\nOleídea é causado pela presença de Jin Dahaad. De acordo\r\ncom o relato do Nata, tivemos sorte em descobrir isso antes\r\nde a situação piorar. Abata-o antes que afete outras áreas.",
+      "ko": "진 다하드가 활성화된 영향으로 기름 솟는 계곡의 연용맥이\r\n동결됐습니다. 나타의 보고 덕분에 피해가 커지기 전에\r\n발견했어요. 각지에 영향이 가기 전에 토벌을 요청합니다.",
+      "zh-Hant": "已確認到湧油山谷的鍊龍脈受到凍峰龍活躍化的影響而凍結。\r\n根據拿塔的報告，能在災情擴大前發現實為不幸中的大幸。\r\n我在此要求你在影響擴大到各地前討伐牠。",
+      "zh-Hans": "已确认涌油谷的炼龙脉受冻峰龙活跃化的影响而冰封。\r\n多亏纳塔的报告，能在灾情扩大前发现已是不幸中的万幸。\r\n公会要求你在各地受到影响之前讨伐它。",
+      "ar": "لقد تأكدنا من أن نشاط (جين دهاد) هو السبب\r\nفي تجمد طريق وايفرن في حوض آبار النفط.\r\nوفقًا لتقرير (ناتا)، نحن محظوظون لأننا اكتشفنا هذا\r\nقبل أن ينتشر الضرر بشكل أكبر.\r\nاذبحه قبل أن يبدأ في إصابة\r\nمناطق أخرى.",
+      "th": "ยืนยันแล้วว่าทางมังกรที่กลายเป็นน้ำแข็งในแอ่งบ่อน้ำมันเป็น\r\nฝีมือของจิน ดาฮาดแน่นอน รายงานจากนาตาระบุว่าโชคดีที่\r\nเราหาตัวการเจอก่อนที่ความเสียหายจะแผ่ขยายไปมากกว่านี้\r\nรีบกำจัดมันก่อนพื้นที่อื่นๆ จะได้รับผลกระทบ",
+      "es-419": "Se confirmó que el Jin Dahaad fue la causa de la\r\ncongelación de la dracosenda en la Cuenca Oleosa. Según el\r\ninforme de Nata, aún se pueden evitar daños más graves.\r\nAbátelo antes de que afecte a otras zonas."
+    },
+    "chapter": null,
+    "sort": 39,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 30
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 1553456768,
+            "count": 1
+          }
+        ]
+      },
+      "location": 544388992
+    },
+    "rewards": {
+      "zenny": 21960,
+      "hunter_rank_points": 1200,
+      "guild_points": 360,
+      "items": [
+        {
+          "item_id": 158,
+          "amount": 2,
+          "chance": 13
+        },
+        {
+          "item_id": 600,
+          "amount": 2,
+          "chance": 20
+        },
+        {
+          "item_id": 621,
+          "amount": 2,
+          "chance": 13
+        },
+        {
+          "item_id": 625,
+          "amount": 1,
+          "chance": 30
+        },
+        {
+          "item_id": 656,
+          "amount": 2,
+          "chance": 24
+        }
+      ]
+    }
+  },
+  {
     "game_id": 275854528,
     "kind": "optional",
     "client_names": {
@@ -18552,6 +20851,121 @@
     }
   },
   {
+    "game_id": 551616896,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 1,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "赤い舞台と花の刺",
+      "en": "A Stage of Rose and Thorn",
+      "fr": "Scène de rose et d'épine",
+      "it": "Palco di rose e rovi",
+      "de": "Die Bühne der Rosen und Dornen",
+      "es": "Rosas y espinas",
+      "ru": "Роза и её шипы",
+      "pl": "Scena róży i ciernia",
+      "pt-BR": "Palco de Rosas e Espinhos",
+      "ko": "붉은 무대와 꽃의 가시",
+      "zh-Hant": "緋紅舞台與尖銳花刺",
+      "zh-Hans": "红舞台与花之刺",
+      "ar": "أرض يملؤها الورد والشوك",
+      "th": "เวทีแห่งกุหลาบและ ขวากหนาม",
+      "es-419": "Escenario de rosas y espinas"
+    },
+    "descriptions": {
+      "ja": "星の隊エリックがラバラ・バリナに捕獲されました（救助済み）。\r\n獲物を奪った存在をラバラ・バリナは許さないでしょう。安全確保\r\nのためラバラ・バリナの狩猟を要請します。",
+      "en": "Erik of the Astrum Unit was rescued after being captured\r\nby a Lala Barina. It is likely to retaliate over the loss of\r\nits prey. Please go hunt them to avoid further victims.",
+      "fr": "Erik de l'unité Astrum a été secouru après avoir été capturé\r\npar une Lala Barina. Elle risque de se venger d'avoir perdu\r\nsa proie. Chasse-la afin d'éviter d'autres victimes.",
+      "it": "Erik dell'Unità Astrum è stato salvato dopo essere stato\r\ncatturato da un Lala Barina. È probabile che il mostro\r\ncerchi vendetta per la perdita della sua preda.\r\nTi invito a dargli la caccia per impedire\r\nche faccia altre vittime.",
+      "de": "Erik von der Astrum-Einheit wurde aus den Fängen der Lala\r\nBarina befreit. Sie wird sich sicherlich für den Verlust ihrer\r\nBeute rächen wollen. Bitte jage sie, um weitere Opfer zu\r\nvermeiden.",
+      "es": "Erik, de la unidad Astrum, fue rescatado después de que una\r\nLala Barina lo capturara. Las Lala Barina suelen contraatacar\r\ncuando pierden una presa. Cázala para evitar más víctimas.",
+      "ru": "Эрик из отряда «Аструм» спасён от лалы барины. Но монстр\r\nне желает так просто расставаться с добычей. Победите лалу\r\nбарину, чтобы больше никто не пострадал.",
+      "pl": "Erik z Jednostki Astrum został uratowany po schwytaniu przez\r\nLala Barinę. Potwory prawdopodobnie będą się chciały zemścić\r\nza utratę zdobyczy. Upoluj je, by uniknąć kolejnych ofiar.",
+      "pt-BR": "Erik, da Unidade Astrum, é resgatado depois que\r\numa Lala Barina o captura. É provável que ela busque\r\nvingança. Cace-a para evitar mais vítimas.",
+      "ko": "라바라 바리나에게서 별 부대 에릭을 구조했습니다.\r\n라바라 바리나는 사냥감을 가로챈 존재를 용서하지 않겠죠.\r\n안전 확보를 위해 라바라 바리나 사냥을 요청합니다.",
+      "zh-Hant": "刺花蜘蛛擄走了星辰隊的艾力克。雖然已經成功救回，但刺花蜘蛛\r\n發現獵物被搶走，恐怕不會就此罷休。為確保安全，請你狩獵刺花\r\n蜘蛛。",
+      "zh-Hans": "刺花蜘蛛掳走了星之队的艾瑞克。虽然已经成功救回，然而猎物被\r\n夺，恐怕刺花蜘蛛不会善罢甘休。\r\n为了确保安全，请前去狩猎刺花蜘蛛。",
+      "ar": "تم إنقاذ (إريك) التابع لوحدة (أستروم) بعد أن أسره\r\nوحش (لالا بارينا). من المرجح أن وحش (لالا بارينا)\r\nينتقم بسبب فقدان فرائسه.\r\nيُرجى الذهاب لاصطياده لتجنب المزيد من الضحايا.",
+      "th": "เอริคจากหน่วยแอสตรัมได้รับการช่วยเหลือหลังจากถูก\r\nลาลา บารินาจับไป ดูเหมือนมันอยากจะแก้แค้นเพราะเสีย\r\nเหยื่อ โปรดไปล่าพวกมันเพื่อป้องกันไม่ให้มีเหยื่อเพิ่มอีก",
+      "es-419": "Erik, de la unidad Astrum, fue rescatado después de que\r\nun Lala Barina lo capturara. Los Lala Barina suelen\r\ncontraatacar cuando pierden una presa.\r\nCázalos para evitar más víctimas."
+    },
+    "chapter": null,
+    "sort": 5,
+    "objective": {
+      "kind": "hunt",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 2
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -1528962176,
+            "count": 1
+          }
+        ]
+      },
+      "location": -859829056
+    },
+    "rewards": {
+      "zenny": 3960,
+      "hunter_rank_points": 50,
+      "guild_points": 25,
+      "items": [
+        {
+          "item_id": 13,
+          "amount": 1,
+          "chance": 14
+        },
+        {
+          "item_id": 26,
+          "amount": 2,
+          "chance": 15
+        },
+        {
+          "item_id": 28,
+          "amount": 1,
+          "chance": 22
+        },
+        {
+          "item_id": 53,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 58,
+          "amount": 1,
+          "chance": 17
+        },
+        {
+          "item_id": 67,
+          "amount": 2,
+          "chance": 15
+        }
+      ]
+    }
+  },
+  {
     "game_id": 581006272,
     "kind": "optional",
     "client_names": {
@@ -19002,6 +21416,121 @@
           "item_id": 655,
           "amount": 1,
           "chance": 20
+        }
+      ]
+    }
+  },
+  {
+    "game_id": 857671872,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　ハンター",
+      "en": "Hunter (Avis Unit)",
+      "fr": "Chasseur (unité Avis)",
+      "it": "Cacciatore (unità Avis)",
+      "de": "Jäger (Avis-Einheit)",
+      "es": "Cazador (unidad Avis)",
+      "ru": "Охотник (отряд «Авис»)",
+      "pl": "Łowca (Jednostka Avis)",
+      "pt-BR": "Caçador (Unidade Avis)",
+      "ko": "새 부대 헌터",
+      "zh-Hant": "飛鳥隊　獵人",
+      "zh-Hans": "鸟之队　猎人",
+      "ar": "الصياد (وحدة أفيس)",
+      "th": "ฮันเตอร์ (หน่วยเอวิส)",
+      "es-419": "Cazador (unidad Avis)"
+    },
+    "level": 3,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "護竜ゾ・シア",
+      "en": "Guardian Zoh Shia",
+      "fr": "Zoh Shia Gardien",
+      "it": "Zoh Shia guardiano",
+      "de": "Wächter Zoh Shia",
+      "es": "Zoh Shia Guardián",
+      "ru": "Страж Зо Шиа",
+      "pl": "Zoh Shia Strażnik",
+      "pt-BR": "Zoh Shia Guardião",
+      "ko": "수호룡 조 시아",
+      "zh-Hant": "究極護龍白熾龍",
+      "zh-Hans": "究极护龙白炽龙",
+      "ar": "(زو شيا) حارس",
+      "th": "การ์เดียนโซห์ ชิอา",
+      "es-419": "Zoh Shia Guardián"
+    },
+    "descriptions": {
+      "ja": "龍灯にとりつき、千年の眠りにつく護竜。\r\nもうまもなく目覚めるだろう。\r\nハンターの意志により、これよりゾ・シアを討伐する。",
+      "en": "The Guardian that has slept for eons in the thrall\r\nof the Dragontorch now teeters on the edge of\r\nawakening. The time to slay Zoh Shia has come.",
+      "fr": "Le Gardien qui sommeillait depuis des temps\r\nimmémoriaux, nichant à la Torche draconique,\r\nmenace à présent de se réveiller. Il est temps\r\nd'éliminer le Zoh Shia.",
+      "it": "Il guardiano che da secoli dorme sotto il controllo della Fiaccola\r\nora è sul punto di svegliarsi. È arrivata l'ora di abbattere Zoh Shia.",
+      "de": "Der Wächter, der seit Äonen im Bann der Drachenfackel\r\nschlief, ist kurz vor dem Erwachen. Die Jagd auf den Zoh\r\nShia beginnt.",
+      "es": "El Guardián que ha yacido durante eones bajo el yugo\r\nde la Tea Dracónida ahora se debate entre el sueño\r\ny el despertar. Ha llegado la hora de abatir a Zoh Shia.",
+      "ru": "Прикованный к Драконьему светочу страж вот-вот\r\nпробудится от многовекового сна. Пришло время\r\nуничтожить Зо Шиа.",
+      "pl": "Strażnik, który przez eony spał w niewoli Smoczego Ognia,\r\nteraz balansuje na krawędzi przebudzenia. Nadszedł czas,\r\nby zgładzić Zoh Shia.",
+      "pt-BR": "O guardião que hibernou por eras nas entranhas\r\nda Tocha Dracônica agora está prestes a acordar.\r\nChegou o momento de abater Zoh Shia.",
+      "ko": "용등에 붙은 채 천 년 동안 잠든 수호룡.\r\n머지않아 깨어날 것이다.\r\n헌터의 의지로 조 시아를 토벌한다.",
+      "zh-Hant": "攀在龍燈上陷入千年沉眠的護龍即將甦醒。我依獵人自身的意願，\r\n開始討伐白熾龍。",
+      "zh-Hans": "盘踞于龙灯，沉睡千年的护龙即将苏醒。\r\n我将遵循猎人自身的意愿，讨伐白炽龙。",
+      "ar": "الوحش الحارس الذي نام لدهور\r\nتحت سيطرة شعلة التنين\r\nيتأرجح الآن على حافة الاستيقاظ.\r\nحان الوقت لذبح (زو شيا).",
+      "th": "การ์เดียนที่หลับใหลมานานชั่วกัปชั่วกัลป์ภายใต้อำนาจ\r\nของขุมพลังมังกร บัดนี้กำลังจะตื่นขึ้น ถึงเวลาแล้วที่จะ\r\nต้องสังหารโซห์ ชิอา",
+      "es-419": "El Guardián que se mantuvo dormido durante eones bajo el\r\nyugo de la Antorcha del Dragón ahora se tambalea entre\r\nel sueño y la vigilia. Llegó la hora de abatir a Zoh Shia."
+    },
+    "chapter": null,
+    "sort": 28,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 7
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -2003468672,
+            "count": 1
+          }
+        ]
+      },
+      "location": 905584064
+    },
+    "rewards": {
+      "zenny": 10080,
+      "hunter_rank_points": 225,
+      "guild_points": 75,
+      "items": [
+        {
+          "item_id": 156,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 454,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 607,
+          "amount": 1,
+          "chance": 18
+        },
+        {
+          "item_id": 619,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 623,
+          "amount": 1,
+          "chance": 22
+        },
+        {
+          "item_id": 664,
+          "amount": 1,
+          "chance": 15
         }
       ]
     }
@@ -19916,6 +22445,236 @@
     }
   },
   {
+    "game_id": 1339655296,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 3,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "孤独な影の白い夢",
+      "en": "The Pale Dream of a Lone Shadow",
+      "fr": "Le rêve blafard d'une ombre solitaire",
+      "it": "Il debole sogno di un'ombra solitaria",
+      "de": "Blasser Traum eines einsamen Schattens",
+      "es": "Sueño pálido de una sombra solitaria",
+      "ru": "Блёклые грёзы одинокой тени",
+      "pl": "Nikłe sny Samotnego Cienia",
+      "pt-BR": "Sonho Pálido de uma Sombra Solitária",
+      "ko": "고독한 그림자의 하얀 꿈",
+      "zh-Hant": "孤獨之影的蒼白夢境",
+      "zh-Hans": "孤独之影的白色梦境",
+      "ar": "الحلم الواهن للظل الوحيد",
+      "th": "ความฝันสีจางของ เงามืดที่เดียวดาย",
+      "es-419": "Sueño pálido de una sombra solitaria"
+    },
+    "descriptions": {
+      "ja": "食を覚えた護竜アルシュベルドが暴走状態となり、目に付くものす\r\nべての殺戮を行い始めています。生態系の調和を目指す者達の一員\r\nとして、護竜アルシュベルドの…討伐を要請します。",
+      "en": "Now that the Guardian Arkveld has learned how to feed,\r\nit has gone berserk and is attacking everything in sight.\r\nIt must be slain in order to restore balance to the ecosystem.",
+      "fr": "Maintenant que l'Arkveld Gardien a appris à se nourrir,\r\nil est devenu fou et attaque tout ce qu'il voit. Il faut\r\nl'éliminer afin de rétablir l'équilibre de l'écosystème.",
+      "it": "L'Arkveld guardiano, da quando ha imparato a nutrirsi,\r\nè diventato furioso e sta attaccando qualsiasi cosa gli capiti a tiro.\r\nBisogna abbatterlo per ripristinare l'equilibrio dell'ecosistema.",
+      "de": "Nun, da der Wächter-Arkveld zu fressen gelernt hat, ist er\r\nvor Wut völlig durchgedreht und greift alles an, das ihm\r\nzu nahe kommt. Er muss erlegt werden, um das Ökosystem\r\nwieder ins Gleichgewicht zu bringen.",
+      "es": "Ahora que el Arkveld Guardián ha aprendido a alimentarse,\r\nha enloquecido y ataca todo lo que se cruza en su mirada.\r\nHay que abatirlo para restablecer el equilibrio del ecosistema.",
+      "ru": "Арквельд-страж научился поедать добычу и обезумел.\r\nТеперь он атакует всех, кого видит. Его придётся\r\nуничтожить, чтобы восстановить баланс экосистемы.",
+      "pl": "Kiedy Arkveld Strażnik nauczył się żerować, wpadł w szał\r\ni obecnie atakuje wszystko na swojej drodze. Musi zostać\r\nzgładzony, aby przywrócić równowagę w ekosystemie.",
+      "pt-BR": "Agora que o Arkveld Guardião aprendeu a se alimentar, ele\r\nestá enfurecido e atacando tudo o que vê. Ele precisa ser\r\nabatido para restaurarmos o equilíbrio do ecossistema.",
+      "ko": "먹는 법을 배운 수호룡 알슈베르도가 폭주해서 닥치는 대로\r\n살육을 벌이고 있습니다. 생태계의 조화를 바라는 단체의\r\n일원으로서 수호룡 알슈베르도 토벌을... 요청합니다.",
+      "zh-Hant": "學會捕食的護鎖刃龍已經失控，開始大肆殺戮所見之物。\r\n我以維持生態平衡一員的身分，要求你……討伐護鎖刃龍。",
+      "zh-Hans": "学会了进食的护锁刃龙已经开始失控，无差别地杀戮眼前的一切。\r\n我作为追求生态系统和谐的一员……要求你讨伐护锁刃龙。",
+      "ar": "الآن بعد أن تعلم (آركفيلد) الحارس كيفية الالتهام،\r\nأصابته نوبة هياج وصار يهاجم كل ما يراه.\r\nلا بد من ذبحه من أجل استعادة توازن النظام البيئي.",
+      "th": "ตอนนี้การ์เดียนอาร์คเวลด์รู้วิธีล่าเหยื่อแล้ว มันจึงออก\r\nอาละวาดและโจมตีทุกสิ่งที่ขวางหน้า ต้องสังหารมัน\r\nเพื่อฟื้นฟูระบบนิเวศให้สมดุลอีกครั้ง",
+      "es-419": "Ahora que el Arkveld Guardián aprendió a alimentarse,\r\nenloqueció y ataca todo lo que encuentra a su paso. Hay que\r\nabatirlo para restablecer el equilibrio del ecosistema."
+    },
+    "chapter": null,
+    "sort": 26,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 6
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -283654400,
+            "count": 1
+          }
+        ]
+      },
+      "location": 327401792
+    },
+    "rewards": {
+      "zenny": 9720,
+      "hunter_rank_points": 150,
+      "guild_points": 50,
+      "items": [
+        {
+          "item_id": 156,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 454,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 607,
+          "amount": 1,
+          "chance": 18
+        },
+        {
+          "item_id": 619,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 623,
+          "amount": 1,
+          "chance": 22
+        },
+        {
+          "item_id": 664,
+          "amount": 1,
+          "chance": 15
+        }
+      ]
+    }
+  },
+  {
+    "game_id": 1396136064,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊ナタ　代筆",
+      "en": "Nata (Avis Unit)",
+      "fr": "Nata (unité Avis)",
+      "it": "Nata (unità Avis)",
+      "de": "Nata (Avis-Einheit)",
+      "es": "Nata (Unidad Avis)",
+      "ru": "Ната (отряд «Авис»)",
+      "pl": "Nata (Jednostka Avis)",
+      "pt-BR": "Nata (Unidade Avis)",
+      "ko": "새 부대 나타 대필",
+      "zh-Hant": "飛鳥隊　拿塔　代筆",
+      "zh-Hans": "鸟之队 纳塔　代笔",
+      "ar": "ناتا (وحدة أفيس)",
+      "th": "นาตา (หน่วยเอวิส)",
+      "es-419": "Nata (unidad Avis)"
+    },
+    "level": 7,
+    "icon": "none",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "夢から覚めて",
+      "en": "Awaking From a Dream",
+      "fr": "Se réveiller d'un songe",
+      "it": "Destarsi da un sogno",
+      "de": "Erwachen aus einem Traum",
+      "es": "El despertar de un sueño",
+      "ru": "Пробуждение ото сна",
+      "pl": "Przebudzenie ze snu",
+      "pt-BR": "Despertando de um Sonho",
+      "ko": "꿈에서 깨어나",
+      "zh-Hant": "夢醒時分",
+      "zh-Hans": "梦醒时分",
+      "ar": "الاستيقاظ من حلم",
+      "th": "ตื่นจากความฝัน",
+      "es-419": "El despertar de un sueño"
+    },
+    "descriptions": {
+      "ja": "ギルドは周辺地域への安全確保のため、アルシュベルドの討伐を承\r\n認しました。各地を巡り暴走を繰り返していた該当の個体は、非常\r\nに危険な状態と思われます。どうかお気をつけて。",
+      "en": "For the safety of the surrounding regions, you have been\r\nauthorized to slay Arkveld. Based on all the reports of\r\ndestruction caused by this monster, it is of the utmost threat.\r\nApproach with extreme caution.",
+      "fr": "Pour la sécurité des régions environnantes, tu as la\r\npermission d'éliminer l'Arkveld. D'après tous les rapports\r\nsur les ravages causés par ce monstre, il est extrêmement\r\ndangereux. Fais preuve de la plus grande prudence.",
+      "it": "Per la sicurezza delle regioni circostanti, hai ricevuto l'autorizzazione\r\na eliminare l'Arkveld. Stando a tutte le segnalazioni riguardanti\r\nla distruzione causata da questo mostro,  rappresenta una minaccia\r\ndi altissimo livello. Affrontalo con estrema cautela.",
+      "de": "Zur Sicherheit der umliegenden Regionen wurdest du\r\nautorisiert, den Arkveld zu erlegen. Den Berichten über\r\ndie Zerstörungskraft dieses Monsters zufolge ist es eine\r\näußerst große Bedrohung.\r\n\r\nBitte sei vorsichtig.",
+      "es": "Por la seguridad de las regiones colindantes, tienes\r\nautorización para abatir al Arkveld. Según los informes\r\nsobre la destrucción que ha causado este monstruo,\r\nes una gran amenaza. Ten mucho cuidado.",
+      "ru": "Вы получили разрешение на уничтожение арквельда\r\nдля защиты окружающих регионов. Этот монстр\r\nкрайне опасен и уже принёс немало бед. Будьте\r\nпредельно осторожны.",
+      "pl": "Dla bezpieczeństwa okolicznych regionów zostałeś upoważniony\r\ndo zgładzenia Arkvelda. Doniesienia o dokonanych przez niego\r\nzniszczeniach wskazują, że stanowi największe zagrożenie.\r\nZachowaj szczególną ostrożność.",
+      "pt-BR": "Pela segurança das áreas próximas, você recebeu autorização\r\npara abater Arkveld. Baseado em todos os relatos de destruição\r\ncausados por este monstro, esta é a ameaça absoluta.\r\nAproxime-se com cautela.",
+      "ko": "길드는 주변 지역의 안전 확보를 위해 알슈베르도\r\n토벌을 승인했습니다. 각지를 돌아다니며 폭주했던 해당\r\n개체는 매우 위험한 상태일 거예요. 조심하세요.",
+      "zh-Hant": "公會為確保周邊地區安全，已許可你討伐鎖刃龍。牠曾於各地出沒\r\n並大肆破壞，十分危險，請務必多加留意。",
+      "zh-Hans": "为了确保周边地区的安全，公会已许可你讨伐锁刃龙。\r\n它在各地屡施暴行，危险异常，行动时还请务必小心。",
+      "ar": "من أجل سلامة المناطق المجاورة،\r\nلديكَ تصريح بذبح (آركفيلد). بناءً على جميع التقارير\r\nالتي توثق التدمير الذي سببه هذا الوحش، فإنه يمثل تهديدًا بالغ الخطورة.\r\nاقترب بحذر شديد.",
+      "th": "เพื่อความปลอดภัยของพื้นที่โดยรอบ คุณได้รับอนุญาต\r\nให้สังหารอาร์คเวลด์ จากรายงานความเสียหายทั้งหมด\r\nที่มอนสเตอร์ตัวนี้ก่อขึ้น จัดได้ว่ามันเป็นภัยร้ายแรงที่สุด\r\nจงเข้าใกล้ด้วยความระมัดระวังอย่างยิ่ง",
+      "es-419": "Por la seguridad de las regiones colindantes, tienes la\r\nautorización para abatir al Arkveld. Según los informes\r\nsobre la destrucción que causó este monstruo, es una gran\r\namenaza. Ten mucho cuidado."
+    },
+    "chapter": null,
+    "sort": 44,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 40
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 746996864,
+            "count": 1
+          }
+        ]
+      },
+      "location": -1226157568
+    },
+    "rewards": {
+      "zenny": 22320,
+      "hunter_rank_points": 1625,
+      "guild_points": 487,
+      "items": [
+        {
+          "item_id": 62,
+          "amount": 1,
+          "chance": 7
+        },
+        {
+          "item_id": 158,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 579,
+          "amount": 1,
+          "chance": 7
+        },
+        {
+          "item_id": 621,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 625,
+          "amount": 1,
+          "chance": 25
+        },
+        {
+          "item_id": 656,
+          "amount": 1,
+          "chance": 31
+        }
+      ]
+    }
+  },
+  {
     "game_id": 1436491008,
     "kind": "optional",
     "client_names": {
@@ -20366,6 +23125,116 @@
     }
   },
   {
+    "game_id": 1702233856,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊　アルマ",
+      "en": "Alma (Avis Unit)",
+      "fr": "Alma (unité Avis)",
+      "it": "Alma (unità Avis)",
+      "de": "Alma (Avis-Einheit)",
+      "es": "Alma (unidad Avis)",
+      "ru": "Альма (отряд «Авис»)",
+      "pl": "Alma (Jednostka Avis)",
+      "pt-BR": "Alma (Unidade Avis)",
+      "ko": "새 부대 알마",
+      "zh-Hant": "飛鳥隊　阿爾瑪",
+      "zh-Hans": "鸟之队　阿尔玛",
+      "ar": "ألما (وحدة أفيس)",
+      "th": "อัลมา (หน่วยเอวิส)",
+      "es-419": "Alma (unidad Avis)"
+    },
+    "level": 4,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "豊穣に集う者たち",
+      "en": "Lured by Abundance",
+      "fr": "L'attrait de l'abondance",
+      "it": "Attratti dall'abbondanza",
+      "de": "Vom Überfluss herbeigelockt",
+      "es": "Atraído por la abundancia",
+      "ru": "Соблазнённые изобилием",
+      "pl": "Zwabiony urodzajem",
+      "pt-BR": "Atraído por Fartura",
+      "ko": "풍요에 이끌린 자들",
+      "zh-Hant": "豐收期的來客",
+      "zh-Hans": "丰饶期的来客",
+      "ar": "شِراك الوفرة",
+      "th": "ถูกล่อลวงด้วยความ อุดมสมบูรณ์",
+      "es-419": "Atraído por la abundancia"
+    },
+    "descriptions": {
+      "ja": "豊穣化を迎えた緋の森にて、イャンクックの群れを確認しました。\r\nモリバーの投げたペイントボールが１体に当たり、警戒を強めてい\r\nる模様です。保全及び調査のため当該個体を捕獲してください。",
+      "en": "A group of Yian Kut-Ku has been sighted in the Scarlet Forest\r\nthat has entered the season of Plenty. Unfortunately, one\r\nwas hit by a Wudwud paintball, and now they're all on alert.\r\nPlease capture the specified monster for the sake of our\r\ninvestigation.",
+      "fr": "Un groupe de Yian Kut-Ku a été aperçu dans la Forêt écarlate,\r\nqui est entrée en période d'abondance. Malheureusement, l'un\r\nd'entre eux a été touché par une boule de peinture lancée par\r\nun Wudwud, et ils sont sur le qui-vive. Capture le monstre en\r\nquestion pour le bien de nos recherches.",
+      "it": "Con l'arrivo dell'abbondanza, un gruppo di Yian Kut-Ku è\r\nstato avvistato nella Foresta cremisi. Uno di loro è stato\r\ncolpito da un Wudwud con una palla-pittura e ora sono tutti\r\nin allerta. Cattura il mostro indicato per proseguire con\r\nl'indagine.",
+      "de": "Eine Gruppe Yian Kut-Ku wurde im Karminwald gesichtet,\r\nwo die Fülle angebrochen ist. Leider wurde einer von ihnen\r\nvon einer Farbkugel getroffen, und jetzt sind sie allesamt\r\nauf 180. Fange das ausgewiesene Monster zur Untersuchung.",
+      "es": "Se ha avistado un grupo de Yian Kut-Ku en el Bosque Escarlata,\r\nal que ha llegado la estación de bonanza. Por desgracia, a uno\r\nlo golpeó una bola de pintura Wudwud y ahora están en alerta.\r\nCaptura a ese monstruo concreto por el bien de la investigación.",
+      "ru": "В Багряном лесу с началом сезона обилия появилась стая\r\nйан-кут-ку. Увы, в одного из них вудвуд бросил шарик краски,\r\nи все остальные всполошились. Поймайте отмеченного\r\nмонстра — это крайне важно для нашего исследования.",
+      "pl": "W Szkarłatnym Lesie, gdzie panuje pora urodzaju, zauważono\r\ngrupę Yian Kut-Ku. Niestety jeden został trafiony kulką\r\nfarby Leśniaka i teraz wszystkie zachowują czujność.\r\nNa potrzeby naszego śledztwa złap tego potwora.",
+      "pt-BR": "Um grupo de Yian Kut-Kus foi avistado na Floresta Escarlate,\r\nque entrou na estação da fartura. Infelizmente, um deles foi\r\natingido por uma bola de tinta de Wudwuds, e agora todos\r\nestão alertas. Capture o monstro marcado, pelo bem da\r\nnossa investigação.",
+      "ko": "풍요로워진 주홍빛 숲에서 얀쿡크 무리를 확인했습니다.\r\n모리바가 던진 페인트볼이 한 마리에게 명중해 경계하고\r\n있습니다. 확보 및 조사를 위해 해당 개체를 포획해 주세요.",
+      "zh-Hant": "在進入豐收期的緋紅森林中，我們發現了怪鳥的群體。莫利巴\r\n投出的染色球擊中了其中一隻，使牠們變得更加警惕。為了\r\n確保安全及調查，請你捕獲該隻怪鳥。",
+      "zh-Hans": "在迎来丰饶期的绯红森林中，我们发现了怪鸟群。\r\n其中一头被森狸人掷出的染色球命中，它们目前戒心十足。\r\n为了保障安全及推进调查，请你捕获该个体。",
+      "ar": "تم رصد مجموعة (يان كوت-كو) في الغابة القرمزية\r\nالتي دخلت موسم الوفرة. للأسف،\r\nأُصيب أحدها بكرة طلاء الـ(وودوود)\r\nوهي الآن جميعًا في حالة استنفار.\r\nيُرجى أسر الوحش المحدد من أجل استقصائنا.",
+      "th": "พบเห็นยีอานคุท-คูฝูงหนึ่งในป่าโลหิตที่เข้าสู่\r\nฤดูอุดมสมบูรณ์ แต่โชคร้ายที่ตัวหนึ่งถูกลูกบอลสี\r\nของวุดวุดพุ่งเข้าใส่ ทำให้ทั้งฝูงระวังตัวขึ้นมา\r\nโปรดจับพวกมันมาเพื่อให้พวกเราตรวจสอบ",
+      "es-419": "Se avistó a un grupo de Yian Kut-Ku en el Bosque Escarlata,\r\nal que ha llegado la estación de la abundancia.\r\nPor desgracia, a uno de ellos lo golpeó una bola de pintura\r\ny ahora están en alerta. Captura a ese monstruo por el bien\r\nde la investigación."
+    },
+    "chapter": null,
+    "sort": 29,
+    "objective": {
+      "kind": "capture",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 8
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": 402056736,
+            "count": 1
+          }
+        ]
+      },
+      "location": -859829056
+    },
+    "rewards": {
+      "zenny": 12960,
+      "hunter_rank_points": 550,
+      "guild_points": 165,
+      "items": [
+        {
+          "item_id": 156,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 594,
+          "amount": 1,
+          "chance": 25
+        },
+        {
+          "item_id": 619,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 624,
+          "amount": 1,
+          "chance": 25
+        },
+        {
+          "item_id": 655,
+          "amount": 1,
+          "chance": 20
+        }
+      ]
+    }
+  },
+  {
     "game_id": 1717405568,
     "kind": "optional",
     "client_names": {
@@ -20476,6 +23345,121 @@
           "item_id": 622,
           "amount": 1,
           "chance": 22
+        }
+      ]
+    }
+  },
+  {
+    "game_id": 1836281600,
+    "kind": "assignment",
+    "client_names": {
+      "ja": "鳥の隊アルマ　代筆",
+      "en": "Alma (On behalf of Zatoh)",
+      "fr": "Alma (pour Zatoh)",
+      "it": "Alma (per Zatoh)",
+      "de": "Alma (im Auftrag von Zatoh)",
+      "es": "Alma (de parte de Zatoh)",
+      "ru": "Альма (по поручению Затто)",
+      "pl": "Alma (w imieniu Zatoha)",
+      "pt-BR": "Alma (Em nome de Zatoh)",
+      "ko": "새 부대 알마 대필",
+      "zh-Hant": "飛鳥隊　阿爾瑪　代筆",
+      "zh-Hans": "鸟之队 阿尔玛　代笔",
+      "ar": "ألما (نيابة عن زاتو)",
+      "th": "อัลมา (พูดแทนซาโทห์)",
+      "es-419": "Alma (de parte de Zatoh)"
+    },
+    "level": 6,
+    "icon": "quest",
+    "time_limit_minutes": 50,
+    "lives": 3,
+    "titles": {
+      "ja": "轟くは煌雷",
+      "en": "Roaring Rey Dau",
+      "fr": "Rey Dau rugissant",
+      "it": "Rey Dau ruggente",
+      "de": "Das Brüllen des Rey Dau",
+      "es": "El rugido de Rey Dau",
+      "ru": "Ревущий рей дау",
+      "pl": "Ryczący Rey Dau",
+      "pt-BR": "O Rugido de Rey Dau",
+      "ko": "울려 퍼지는 황뢰",
+      "zh-Hant": "轟天煌雷",
+      "zh-Hans": "煌雷轰鸣",
+      "ar": "راي داو الهادر",
+      "th": "เรย์ ดาวคำราม",
+      "es-419": "Rugido de Rey Dau"
+    },
+    "descriptions": {
+      "ja": "村からそう遠くない高台で、レ・ダウを見つけたんだ。（中略）遠\r\n目からでも荒ぶる様子が分かる程だった。ええ…それで、何かが起\r\nこる前に皆に避難をしてもらったんです。",
+      "en": "We sighted a Rey Dau on a plateau not far out. Even from\r\nafar, its fury was clear to see. It was terrifying... So we\r\ndecided to evacuate the village, before anything happened.",
+      "fr": "Nous avons repéré un Rey Dau sur un plateau proche d'ici.\r\nMême à bonne distance, sa fureur était manifeste. Il était\r\nterrifiant... Alors nous avons préféré évacuer le village,\r\navant qu'il n'arrive quelque chose.",
+      "it": "Abbiamo avvistato un Rey Dau su un altopiano poco distante.\r\nNonostante fosse lontano, la sua furia era evidente. È stato\r\nterribile... Così abbiamo scelto di evacuare il villaggio prima\r\nche accadesse qualcosa.",
+      "de": "Wir haben nicht weit von hier einen Rey Dau gesichtet.\r\nSelbst von Weitem konnte man seinen Zorn deutlich sehen.\r\nEs war schrecklich... Also haben wir das Dorf evakuiert,\r\nbevor etwas passieren konnte.",
+      "es": "Hemos avistado al Rey Dau en una meseta no muy lejos de aquí.\r\nIncluso en la distancia, su furia era evidente. Daba miedo...\r\nHemos decidido evacuar la aldea, antes de que pase nada.",
+      "ru": "Мы заметили на плато рей дау. То, что он в ярости,\r\nбыло заметно издалека. Жуткое зрелище… Так что\r\nмы на всякий случай вывели людей из деревни.",
+      "pl": "Na płaskowyżu nieopodal stąd dostrzegliśmy Rey Dau. Jego\r\ngniew widoczny był już z daleka. To było przerażające...\r\nDlatego postanowiliśmy ewakuować wioskę, zanim\r\ncokolwiek mogło się wydarzyć.",
+      "pt-BR": "Avistamos um Rey Dau em um platô próximo. Mesmo de longe,\r\nera possível ver sua fúria. Foi aterrorizante... Então\r\ndecidimos evacuar a aldeia, antes que algo ruim acontecesse.",
+      "ko": "마을 근처 고지대에서 레 다우가 발견됐어. (중략)\r\n멀리서 봐도 날뛴다는 걸 알 정도였어. 맞아요...\r\n그래서 무슨 일이 생기기 전에 주민들을 대피시켰어요.",
+      "zh-Hant": "我們在離村子不遠的高台上發現了煌雷龍。（中略）就算離遠也\r\n可以看到牠在發狂。嗯……所以為了以防萬一，我們就請村民們\r\n提前去避難了。",
+      "zh-Hans": "在离村子不远的高台上发现了煌雷龙。\r\n（略）离很远都能看出它的狂暴。\r\n是啊……所以我们才选择让大家先行避难，以防万一。",
+      "ar": "لقد رصدنا وحش (راي داو) على هضبة ليست بعيدة.\r\nحتى من مسافة كبيرة، كان غضبه واضحًا للعيان. كان ذلك مرعبًا... لذا قررنا\r\nإخلاء القرية من ساكنيها، قبل أن يحدث أي شيء.",
+      "th": "เราเห็นเรย์ ดาวอยู่บนที่ราบไม่ไกลจากที่นี่ แม้มอง\r\nจากระยะไกล ก็ยังสัมผัสได้ถึงความเดือดดาลของมัน\r\nน่าหวาดหวั่นยิ่งนัก... เราจึงตัดสินใจอพยพคนใน\r\nหมู่บ้านก่อนที่จะเกิดเหตุร้ายขึ้น",
+      "es-419": "Avistamos a un Rey Dau en una meseta no muy lejos de aquí.\r\nIncluso en la distancia, su furia era evidente.\r\nFue aterrador... Así que decidimos evacuar la aldea antes\r\nde que sucediera algo."
+    },
+    "chapter": null,
+    "sort": 42,
+    "objective": {
+      "kind": "kill",
+      "requirements": {
+        "max_players": 4,
+        "hunter_rank": 30
+      },
+      "target": {
+        "kind": "monster",
+        "values": [
+          {
+            "monster_id": -1547364608,
+            "count": 1
+          }
+        ]
+      },
+      "location": -1226157568
+    },
+    "rewards": {
+      "zenny": 20520,
+      "hunter_rank_points": 1080,
+      "guild_points": 324,
+      "items": [
+        {
+          "item_id": 62,
+          "amount": 1,
+          "chance": 7
+        },
+        {
+          "item_id": 158,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 579,
+          "amount": 1,
+          "chance": 7
+        },
+        {
+          "item_id": 621,
+          "amount": 1,
+          "chance": 15
+        },
+        {
+          "item_id": 625,
+          "amount": 1,
+          "chance": 25
+        },
+        {
+          "item_id": 656,
+          "amount": 1,
+          "chance": 31
         }
       ]
     }
