@@ -138,13 +138,26 @@ impl<T: GameId> SortByGameId for Vec<T> {
     }
 }
 
-#[derive(Debug, Default)]
+#[derive(Debug)]
 pub struct FileObjects<V: GameId> {
     items: Vec<V>,
     lookup: LookupMap<V::Id>,
 }
 
+impl<T: GameId> Default for FileObjects<T> {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 impl<V: GameId> FileObjects<V> {
+    pub fn new() -> FileObjects<V> {
+        Self {
+            items: Vec::new(),
+            lookup: LookupMap::new(),
+        }
+    }
+
     pub fn with_capacity(capacity: usize) -> Self {
         Self {
             items: Vec::with_capacity(capacity),

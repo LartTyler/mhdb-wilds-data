@@ -996,6 +996,29 @@
     "bitmask_value": 4
   },
   {
+    "game_id": 13836,
+    "names": {
+      "ja": "遺忘の械墟",
+      "en": "Forgotten Machineworks",
+      "fr": "Machinerie oubliée",
+      "it": "Macchina dimenticata",
+      "de": "Vergessenes Werk",
+      "es": "Maquinaria olvidada",
+      "ru": "Заброшенный завод",
+      "pl": "Zapomniana Maszyneria",
+      "pt-BR": "Maquinário Esquecido",
+      "ko": "망각의 기계 폐허",
+      "zh-Hant": "被遺忘的機械廢墟",
+      "zh-Hans": "遗忘的机械废墟",
+      "ar": "ورش الآلات المنسية",
+      "th": "โรงเครื่องจักรที่ถูกลืม",
+      "es-419": "Maquinaria olvidada"
+    },
+    "areas": 1,
+    "camps": [],
+    "bitmask_value": 16384
+  },
+  {
     "game_id": 327401792,
     "names": {
       "ja": "竜都の跡形",
@@ -1214,6 +1237,75 @@
       }
     ],
     "bitmask_value": 32
+  },
+  {
+    "game_id": 544388992,
+    "names": {
+      "ja": "氷鎖の凍峰",
+      "en": "Rimechain Peak",
+      "fr": "Cimes gelées",
+      "it": "Picco brinachiusa",
+      "de": "Frostspitze",
+      "es": "Pico de Escarcha",
+      "ru": "Пик Морозная Цепь",
+      "pl": "Szczyt Szronowych Łańcuchów",
+      "pt-BR": "Pico Trancagelado",
+      "ko": "빙쇄의 동봉",
+      "zh-Hant": "冰鎖凍峰",
+      "zh-Hans": "冰锁冻峰",
+      "ar": "قمة ريميتشين",
+      "th": "ยอดเขาน้ำแข็งร้อยเรียง",
+      "es-419": "Pico Cadena de Escarcha"
+    },
+    "areas": 4,
+    "camps": [],
+    "bitmask_value": 2048
+  },
+  {
+    "game_id": 905584064,
+    "names": {
+      "ja": "龍灯の社",
+      "en": "Dragontorch Shrine",
+      "fr": "Sanctuaire de la Torche",
+      "it": "Santuario della Fiaccola",
+      "de": "Drachenfackel-Schrein",
+      "es": "Santuario de la Tea Dracónida",
+      "ru": "Храм Драконьего светоча",
+      "pl": "Świątynia Smoczego Ognia",
+      "pt-BR": "Altar da Tocha Dracônica",
+      "ko": "용등의 사원",
+      "zh-Hant": "龍燈聖域",
+      "zh-Hans": "龙灯圣域",
+      "ar": "ضريح شعلة التنين",
+      "th": "วิหารขุมพลังมังกร",
+      "es-419": "Santuario de la Antorcha del Dragón"
+    },
+    "areas": 1,
+    "camps": [],
+    "bitmask_value": 4096
+  },
+  {
+    "game_id": 1181994624,
+    "names": {
+      "ja": "竜谷の跡地",
+      "en": "Wounded Hollow",
+      "fr": "Vallon meurtri",
+      "it": "Valle trafitta",
+      "de": "Klauenriss",
+      "es": "Hoyo de los heridos",
+      "ru": "Изувеченная лощина",
+      "pl": "Dolina Ran",
+      "pt-BR": "Vão Ferido",
+      "ko": "용곡의 터",
+      "zh-Hant": "龍谷遺址",
+      "zh-Hans": "龙谷遗址",
+      "ar": "الوادي الجريح",
+      "th": "หุบเขาร้าวราน",
+      "es-419": "Valle Lacerado"
+    },
+    "areas": 1,
+    "camps": [],
+    "bitmask_value": 1024
   },
   {
     "game_id": 1182228864,

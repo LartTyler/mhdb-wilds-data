@@ -1,13 +1,15 @@
 use crate::processor::{
-    LanguageMap, Lookup, LookupMap, PopulateStrings, Processor, ReadFile, WriteFile,
+    FileObjects, GameId, LanguageMap, PopulateStrings, Processor, ReadFile, SortByGameId, WriteFile,
 };
 use crate::serde::ordered_map;
 use crate::should_run;
+use anyhow::Context;
 use rslib::config::Config;
 use rslib::formats::msg::{LanguageCode, Msg};
 use serde::{Deserialize, Deserializer, Serialize};
 use serde_repr::Deserialize_repr;
 use std::collections::HashMap;
+use std::sync::LazyLock;
 
 pub type StageId = isize;
 pub type GimmickId = isize;
@@ -26,33 +28,48 @@ const GIMMICK_STRINGS: &str = "msg/Gimmick.json";
 
 pub const OUTPUT: &str = "Stage.json";
 
+static STAGE_NAME_MAP: LazyLock<HashMap<&'static str, &'static str>> = LazyLock::new(|| {
+    HashMap::from([
+        ("ST101", "53c75773-e1c1-4842-b853-594c064c9dcf"),
+        ("ST102", "b05b96d2-3151-447c-911c-9e3d3b9e781c"),
+        ("ST103", "53dbc540-c48a-4c3d-bf1a-e7a715db927c"),
+        ("ST104", "c19b98a4-c220-4891-ac0e-15e21edf67bc"),
+        ("ST105", "2d17ecc9-6c48-4544-91ed-a078e05a4075"),
+        ("ST401", "96c9fa8f-0ac2-4351-a636-363fef236722"),
+        ("ST402", "bf7c1e0b-41ef-4a42-bbdb-b8cbb56089fa"),
+        ("ST403", "e1d6d887-5bb9-4246-b08c-eb540a49947f"),
+        ("ST405", "8c000ff9-6104-47c4-a616-af6a7510b6fd"),
+    ])
+});
+
 pub(super) fn process(config: &Config, filters: &[Processor]) -> anyhow::Result<()> {
     should_run!(filters, Processor::Locations);
 
     let data: Vec<StageIdData> = Vec::read_file(config.io.output.join(STAGE_ID_DATA))?;
     let strings = Msg::read_file(config.io.output.join(STAGE_STRINGS))?;
 
-    let mut stages: Vec<Stage> = Vec::with_capacity(data.len());
-    let mut lookup = LookupMap::with_capacity(data.len());
+    let mut stages: FileObjects<Stage> = FileObjects::default();
 
     for data in data {
-        // Skip the first "INVALID" entry in the enum file.
-        // Additionally, we only care about ST1XX stages, which are the actual field zones. I think.
-        if data.value <= -1 || !data.name.starts_with("ST1") {
+        // We have to maintain a mapping of known locations, since the data files don't seem to
+        // have that information (that I can find, at least...). For any entry in the stage data
+        // file that we don't know about, skip it with a warning.
+        if !STAGE_NAME_MAP.contains_key(data.name.as_str()) {
             continue;
         }
 
         let mut stage = Stage::from(&data);
         strings.populate(data.get_name_guid(), &mut stage.names);
 
-        lookup.insert(stage.game_id, stages.len());
-        stages.push(stage);
+        stages.add(stage);
     }
 
     let data: Vec<DarkAreaData> = Vec::read_file(config.io.output.join(DARK_AREA_DATA))?;
 
     for data in data {
-        let Some(stage) = lookup.find_in_mut(data.stage_id, &mut stages) else {
+        log::debug!("Processing area count for {}", data.stage_id);
+
+        let Some(stage) = stages.get_mut(data.stage_id) else {
             continue;
         };
 
@@ -74,7 +91,10 @@ pub(super) fn process(config: &Config, filters: &[Processor]) -> anyhow::Result<
             })
             .max();
 
-        stage.areas = area_count.expect("A field stage shouldn't have zero zones??");
+        // Some areas (like the Forgotten Machineworks) are just one big zone, and don't have
+        // numbered camps in the dark zones file. If we found nothing while trying to derive
+        // a correct zone count, just fall back on 1.
+        stage.areas = area_count.unwrap_or(1);
     }
 
     let data: Vec<GimmickIdData> = Vec::read_file(config.io.output.join(GIMMICK_ID_DATA))?;
@@ -99,7 +119,9 @@ pub(super) fn process(config: &Config, filters: &[Processor]) -> anyhow::Result<
         let path = config.io.output.join(CAMP_PATH_PREFIX).join(name);
         let camp_data = CampData::read_file(path)?;
 
-        let stage = lookup.find_or_panic_mut(camp_data.stage_id, &mut stages);
+        let stage = stages
+            .get_mut(camp_data.stage_id)
+            .with_context(|| format!("Could not find stage with ID {}", camp_data.stage_id))?;
 
         let mut camp = Camp::from(camp_data);
         camp.game_id = data.id;
@@ -142,11 +164,11 @@ pub(super) fn process(config: &Config, filters: &[Processor]) -> anyhow::Result<
         stage.camps.push(camp);
     }
 
-    for stage in &mut stages {
+    for stage in stages.items_mut() {
         stage.camps.sort_by_key(|v| v.area);
     }
 
-    stages.sort_by_key(|v| v.game_id);
+    let stages = stages.into_items().sorted_by_game_id();
     stages.write_file(config.merged_path(OUTPUT))?;
 
     Ok(())
@@ -162,6 +184,14 @@ pub struct Stage {
     pub areas: u16,
     pub camps: Vec<Camp>,
     pub bitmask_value: StageBitmask,
+}
+
+impl GameId for Stage {
+    type Id = StageId;
+
+    fn get_game_id(&self) -> Self::Id {
+        self.game_id
+    }
 }
 
 impl From<&StageIdData> for Stage {
@@ -187,19 +217,35 @@ struct StageIdData {
 }
 
 impl StageIdData {
+    const STAGE_PLAINS: &str = "ST101";
+    const STAGE_FOREST: &str = "ST102";
+    const STAGE_BASIN: &str = "ST103";
+    const STAGE_CLIFFS: &str = "ST104";
+    const STAGE_RUINS: &str = "ST105";
+    const STAGE_HOLLOW: &str = "ST401";
+    const STAGE_PEAK: &str = "ST402";
+    const STAGE_SHRINE: &str = "ST403";
+    const STAGE_MACHINEWORKS: &str = "ST405";
+
     fn bitmask(&self) -> StageBitmask {
         1 << (self.value + 1)
     }
 
     fn get_name_guid(&self) -> &str {
-        // Mappings current as of 2025-03-31
+        // Mappings current as of 2026-11-20
         match self.name.as_ref() {
-            "ST101" => "53c75773-e1c1-4842-b853-594c064c9dcf",
-            "ST102" => "b05b96d2-3151-447c-911c-9e3d3b9e781c",
-            "ST103" => "53dbc540-c48a-4c3d-bf1a-e7a715db927c",
-            "ST104" => "c19b98a4-c220-4891-ac0e-15e21edf67bc",
-            "ST105" => "2d17ecc9-6c48-4544-91ed-a078e05a4075",
-            v => panic!("Unrecognized stage name {v}; you probably forgot to add a mapping :("),
+            Self::STAGE_PLAINS => "53c75773-e1c1-4842-b853-594c064c9dcf",
+            Self::STAGE_FOREST => "b05b96d2-3151-447c-911c-9e3d3b9e781c",
+            Self::STAGE_BASIN => "53dbc540-c48a-4c3d-bf1a-e7a715db927c",
+            Self::STAGE_CLIFFS => "c19b98a4-c220-4891-ac0e-15e21edf67bc",
+            Self::STAGE_RUINS => "2d17ecc9-6c48-4544-91ed-a078e05a4075",
+            Self::STAGE_HOLLOW => "96c9fa8f-0ac2-4351-a636-363fef236722",
+            Self::STAGE_PEAK => "bf7c1e0b-41ef-4a42-bbdb-b8cbb56089fa",
+            Self::STAGE_SHRINE => "e1d6d887-5bb9-4246-b08c-eb540a49947f",
+            Self::STAGE_MACHINEWORKS => "8c000ff9-6104-47c4-a616-af6a7510b6fd",
+            v => {
+                panic!("Unrecognized stage identifier {v}; you probably forgot to add a mapping :(")
+            }
         }
     }
 }
