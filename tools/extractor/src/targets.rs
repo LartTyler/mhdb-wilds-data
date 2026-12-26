@@ -86,6 +86,7 @@ pub enum TargetKind {
     All,
     Msg,
     Usr,
+    Rcol,
 }
 
 impl TargetKind {

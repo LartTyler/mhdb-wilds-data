@@ -9,6 +9,9 @@ pub use user_extractor::*;
 mod msg_extractor;
 pub use msg_extractor::*;
 
+mod rcol_extractor;
+pub use rcol_extractor::*;
+
 fn run_command<P: AsRef<Path>, A, S>(path: P, args: A) -> Result<()>
 where
     A: IntoIterator<Item = S> + Debug,

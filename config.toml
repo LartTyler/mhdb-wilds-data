@@ -8,6 +8,14 @@ data = [
     "data/natives",
 ]
 
+[rcol]
+input_prefix = "STM/GameDesign/Player/ActionData"
+
+[[rcol.targets]]
+files = [
+    "Wp??/Collision/Collider/Wp??_Attack.rcol.38",
+]
+
 [user]
 input_prefix = "STM/GameDesign"
 
@@ -144,6 +152,14 @@ files = [
     "Mission/Mission????*/_Quest/Ms*QuestData.user.3"
 ]
 
+[[user.targets]]
+output_prefix = "motion"
+files = [
+    "Common/Player/ActionGuide/ActionGuideData_Wp??Name.user.3",
+    "Player/ActionData/Wp??/Action/Wp??_ActionID.user.3",
+    "Player/ActionData/Wp??/Action/Wp??_ActionParam.user.3",
+]
+
 [msg]
 input_prefix = "STM/GameDesign/Text"
 
@@ -195,6 +211,12 @@ files = [
 output_prefix = "missions/"
 files = [
     "Mission/Mission*.msg.23",
+]
+
+[[msg.targets]]
+output_prefix = "motion"
+files = [
+    "Excel_Action/ActionGuideDataNameText_Wp??.msg.23",
 ]
 
 [merger.missions]

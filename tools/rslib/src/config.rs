@@ -10,6 +10,7 @@ pub struct Config {
     pub io: Io,
     pub user: Files,
     pub msg: Files,
+    pub rcol: Files,
     pub merger: Merger,
 }
 

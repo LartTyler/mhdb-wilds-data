@@ -17,6 +17,9 @@ pub struct Cli {
     #[arg(long)]
     pub skip_translations: bool,
 
+    #[arg(long)]
+    pub skip_rcol: bool,
+
     #[arg(long, short)]
     pub force: Vec<TargetKind>,
 }

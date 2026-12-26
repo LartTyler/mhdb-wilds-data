@@ -9,7 +9,7 @@ use log::LevelFilter;
 use rayon::iter::IntoParallelIterator;
 use rayon::iter::ParallelIterator;
 use rslib::config::{Config, Files, Target};
-use rslib::tools::{Extractor, MsgExtractor, UserExtractor};
+use rslib::tools::{Extractor, MsgExtractor, RcolExtractor, UserExtractor};
 use std::fs;
 use std::path::{Path, PathBuf};
 use wax::Glob;
@@ -30,17 +30,24 @@ fn main() -> Result<()> {
     let style = Style::new().bold().dim();
 
     if !cli.skip_data {
-        println!("{} Running `user` targets...", style.apply_to("[1/2]"));
+        println!("{} Running `user` targets...", style.apply_to("[1/3]"));
         run_targets(&cli, &config, &config.user, ExtractorKind::User)?;
     } else {
-        println!("{} Skipping `user` targets.", style.apply_to("[1/2]"));
+        println!("{} Skipping `user` targets.", style.apply_to("[1/3]"));
     }
 
     if !cli.skip_translations {
-        println!("{} Running `msg` targets...", style.apply_to("[2/2]"));
+        println!("{} Running `msg` targets...", style.apply_to("[2/3]"));
         run_targets(&cli, &config, &config.msg, ExtractorKind::Msg)?;
     } else {
-        println!("{} Skipping `msg` targets.", style.apply_to("[2/2]"));
+        println!("{} Skipping `msg` targets.", style.apply_to("[2/3]"));
+    }
+
+    if !cli.skip_rcol {
+        println!("{} Running `rcol` targets...", style.apply_to("[3/3]"));
+        run_targets(&cli, &config, &config.rcol, ExtractorKind::Rcol)?;
+    } else {
+        println!("{} Skipping `rcol` targets.", style.apply_to("[3/3]"));
     }
 
     Ok(())
@@ -50,6 +57,7 @@ fn main() -> Result<()> {
 enum ExtractorKind {
     User,
     Msg,
+    Rcol,
 }
 
 impl ExtractorKind {
@@ -62,6 +70,9 @@ impl ExtractorKind {
                 Box::new(UserExtractor::create(&config.tools.rsz_layouts, None)?.with_force(force))
             }
             Self::Msg => Box::new(MsgExtractor::create(&config.tools.msg, None).with_force(force)),
+            Self::Rcol => {
+                Box::new(RcolExtractor::new(&config.tools.rsz_layouts)?.with_force(force))
+            }
         })
     }
 
@@ -69,6 +80,7 @@ impl ExtractorKind {
         match self {
             Self::User => Path::new("user"),
             Self::Msg => Path::new("msg"),
+            Self::Rcol => Path::new("rcol"),
         }
     }
 }
@@ -80,6 +92,7 @@ impl From<&ExtractorKind> for TargetKind {
         match value {
             User => Self::Usr,
             Msg => Self::Msg,
+            Rcol => Self::Rcol,
         }
     }
 }
