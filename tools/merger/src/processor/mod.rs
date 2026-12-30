@@ -24,6 +24,7 @@ mod items;
 mod locations;
 mod missions;
 mod monsters;
+mod motion;
 mod skills;
 mod weapons;
 
@@ -58,6 +59,7 @@ pub enum Processor {
     Locations,
     WeaponSeries,
     Missions,
+    MotionValues,
 }
 
 impl Processor {
@@ -248,6 +250,7 @@ pub fn all(config: &Config, filters: &[Processor]) -> anyhow::Result<()> {
         "Merging monster files..." => monsters::process(config, filters, &context)?,
         "Merging location files..." => locations::process(config, filters)?,
         "Merging mission files..." => missions::process(config, filters, &context)?,
+        "Merging motion value files..." => motion::process(config, filters, &context)?,
     }
 
     Ok(())

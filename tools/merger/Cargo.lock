@@ -932,9 +932,9 @@ dependencies = [
 
 [[package]]
 name = "rsz"
-version = "0.2.2"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7136dee16248f14cb55dc890d15c0280e9733e9262a26a9ece7c17d3ca9e2946"
+checksum = "9d8578faefe50198da882393d2a6efbd2691f867f6a7c0051ee8aaf9d78427b8"
 dependencies = [
  "half",
  "log",
